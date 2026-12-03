@@ -1,0 +1,8 @@
+product,site,area_m2,colonies,fresh_sold_kg,dried_sold_kg,honey_lb,revenue_usd,cost_usd,net_usd,dryer_heat_kwh,growing_heat_kwh,break_even_dry_usd_kg,temperature
+Lion’s mane / shiitake,separate controlled mushroom rooms,1000,0,15000.0,500.0,0,325000.0,240000.0,85000.0,6750.0,150000,-60.0,50–60°C
+Specialty hot peppers,sunlit greenhouse,1000,0,5600.0,432.0,0,40096.0,40160.0,-64.0,2952.0,250000,28.14814814814815,50–60°C
+Lemon verbena,lightly heated greenhouse,1000,0,0,400.0,0,18000.0,21200.0,-3200.0,2400.0,180000,53.0,35–45°C
+Chamomile,outdoor / unheated tunnel,1000,0,0.0,120.0,0,4800.0,5760.0,-960.0,720.0,0,48.0,35–45°C
+Lavender,outdoor / unheated tunnel,1000,0,0.0,100.0,0,3500.0,4500.0,-1000.0,450.0,0,45.0,30–40°C
+Saffron,outdoor raised beds,1000,0,0,0.5,0,6000.0,7666.666666666666,-1666.666666666666,3.0,0,15333.333333333332,40–50°C
+Low Carbon Honey (proposed),"apiary + diverse forage, not saffron monoculture",5000,20,0,0,620,3410.0,3500,-90.0,0,0,,no crop dryer

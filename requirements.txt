@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+requests>=2.28
+matplotlib>=3.7
+xlrd>=2.0      # BPA .xls workbooks
+openpyxl>=3.1  # BPA .xlsx workbooks
+pytest>=7      # optional
+scipy>=1.11

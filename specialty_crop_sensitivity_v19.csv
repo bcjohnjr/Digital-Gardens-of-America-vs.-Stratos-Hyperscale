@@ -1,0 +1,4 @@
+scenario,yield_multiplier,price_multiplier,cost_multiplier,annual_revenue_usd,annual_cost_usd,annual_net_usd,cost_per_trillion_if_incremental_usd,net_offset_per_trillion_usd,annual_dryer_heat_mwh,annual_growing_heat_mwh
+low,0.7,0.8,1.15,4040124.4799999995,5366488.799999999,-1326364.3199999994,996411.6915218667,-40.12977627537815,167.265,10440.0
+central,1,1,1,7214508.0,5810160.0,1404348.0,996329.0725364027,42.48920918859969,238.95,10440.0
+high,1.25,1.2,0.95,10821762.0,6425040.0,4396722.0,996238.536853754,133.02489183743518,298.6875,10440.0

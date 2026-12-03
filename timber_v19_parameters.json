@@ -1,0 +1,10 @@
+{
+  "compute": {"area_m2":1497500,"steel_kgco2e_m2":300,"hybrid_kgco2e_m2":225,"wood_m3_m2":0.15,"life_y":20},
+  "density_dry_t_m3":0.45,"carbon_fraction":0.5,
+  "vault_emissions_kgco2e_dry_t":20,
+  "retention":[0,0.5,0.9,1],"additionality":[0,0.5,1],"eligible_fraction":[0,0.5,1],
+  "loss_carbon_as_uncaptured_methane":0,"biogenic_methane_gwp100":27.2,
+  "ag_wood_m3_eligible_m2":{"greenhouses":0.025,"RAS buildings":0.15,"farm dryer buildings":0.15},
+  "vault_cost_usd_dry_t":[50,100,200],
+  "scope":"Hypothetical fire-protected hybrid shell, equivalent structural performance and 20-year accounting life. Wood volume, shell emissions and vault operations are scenario inputs, not measured EPDs or cost quotes. Full retention, full eligibility and full additionality constitute an ideal end-of-life case; regulatory approval and monitored storage required. No leakage assumed in central screen. Nonzero methane losses can be specified."
+}

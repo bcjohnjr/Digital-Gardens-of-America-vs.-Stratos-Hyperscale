@@ -1,0 +1,721 @@
+{
+  "rows": [
+    {
+      "platform": "Digital Gardens",
+      "scenario": "central",
+      "life_y": 4,
+      "annual_tokens": 3.3051874271569204e+16,
+      "energy_t_y": 1687907.4077366225,
+      "hardware_t_y": 342848.75,
+      "infrastructure_t_y": 44925.0,
+      "launch_t_y": 0,
+      "ground_network_t_y": 27427.9,
+      "reentry_t_y": 0,
+      "disposal_t_y": 34284.875,
+      "total_t_y": 2137393.9327366226,
+      "cohort_t": 8549575.73094649,
+      "cohort_tokens": 1.3220749708627682e+17,
+      "t_per_trillion": 64.66785862655847,
+      "usd_per_trillion": 996371.5617455913,
+      "price_20pct_margin_per_trillion": 1245464.452181989,
+      "availability_assumed": 0.999,
+      "mean_live_fraction": 1,
+      "energy_t_per_trillion": 51.06843242437657,
+      "hardware_t_per_trillion": 10.37305016904636,
+      "infrastructure_t_per_trillion": 1.359227002707193,
+      "launch_t_per_trillion": 0.0,
+      "ground_network_t_per_trillion": 0.8298440135237088,
+      "reentry_t_per_trillion": 0.0,
+      "disposal_t_per_trillion": 1.037305016904636,
+      "cost_premium_pct": 10.770979354233766
+    },
+    {
+      "platform": "Stratos-type",
+      "scenario": "central",
+      "life_y": 4,
+      "annual_tokens": 3.2919534434646004e+16,
+      "energy_t_y": 7806415.039535417,
+      "hardware_t_y": 342848.75,
+      "infrastructure_t_y": 59900.0,
+      "launch_t_y": 0,
+      "ground_network_t_y": 27427.9,
+      "reentry_t_y": 0,
+      "disposal_t_y": 34284.875,
+      "total_t_y": 8270876.564535418,
+      "cohort_t": 33083506.25814167,
+      "cohort_tokens": 1.3167813773858402e+17,
+      "t_per_trillion": 251.24524713298416,
+      "usd_per_trillion": 899487.9051843546,
+      "price_20pct_margin_per_trillion": 1124359.8814804433,
+      "availability_assumed": 0.995,
+      "mean_live_fraction": 1,
+      "energy_t_per_trillion": 237.13625279340505,
+      "hardware_t_per_trillion": 10.414750873243532,
+      "infrastructure_t_per_trillion": 1.8195883091517397,
+      "launch_t_per_trillion": 0.0,
+      "ground_network_t_per_trillion": 0.8331800698594826,
+      "reentry_t_per_trillion": 0.0,
+      "disposal_t_per_trillion": 1.0414750873243532,
+      "cost_premium_pct": 0.0
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "optimistic",
+      "life_y": 4,
+      "annual_tokens": 3.3053813142640384e+16,
+      "energy_t_y": 93010.176,
+      "hardware_t_y": 238896.0,
+      "infrastructure_t_y": 115552.50025998731,
+      "launch_t_y": 193629.0,
+      "ground_network_t_y": 6636.0,
+      "reentry_t_y": 2142.2683365109565,
+      "disposal_t_y": 331.8,
+      "total_t_y": 650197.7445964983,
+      "cohort_t": 2600790.9783859933,
+      "cohort_tokens": 1.3221525257056154e+17,
+      "t_per_trillion": 19.6708846205016,
+      "usd_per_trillion": 824477.3237835191,
+      "price_20pct_margin_per_trillion": 1030596.6547293988,
+      "availability_assumed": 0.995,
+      "mean_live_fraction": 0.9606613457776396,
+      "energy_t_per_trillion": 2.813901548926413,
+      "hardware_t_per_trillion": 7.227486855119212,
+      "infrastructure_t_per_trillion": 3.495890164361134,
+      "launch_t_per_trillion": 5.857992818087694,
+      "ground_network_t_per_trillion": 0.20076352375331144,
+      "reentry_t_per_trillion": 0.06481153406616702,
+      "disposal_t_per_trillion": 0.010038176187665572,
+      "cost_premium_pct": -8.33925403204413
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "central",
+      "life_y": 4,
+      "annual_tokens": 3.305214906133391e+16,
+      "energy_t_y": 165031.392,
+      "hardware_t_y": 423882.0,
+      "infrastructure_t_y": 205029.0708726975,
+      "launch_t_y": 676215.375,
+      "ground_network_t_y": 11774.5,
+      "reentry_t_y": 3801.105866221859,
+      "disposal_t_y": 588.725,
+      "total_t_y": 1486322.1687389193,
+      "cohort_t": 5945288.674955677,
+      "cohort_tokens": 1.3220859624533565e+17,
+      "t_per_trillion": 44.969002347798764,
+      "usd_per_trillion": 1796323.1503833109,
+      "price_20pct_margin_per_trillion": 2245403.9379791385,
+      "availability_assumed": 0.97,
+      "mean_live_fraction": 0.8330191017652092,
+      "energy_t_per_trillion": 4.993060865535734,
+      "hardware_t_per_trillion": 12.824642634081508,
+      "infrastructure_t_per_trillion": 6.203199389311449,
+      "launch_t_per_trillion": 20.459044092569194,
+      "ground_network_t_per_trillion": 0.3562400731689308,
+      "reentry_t_per_trillion": 0.11500328947350011,
+      "disposal_t_per_trillion": 0.01781200365844654,
+      "cost_premium_pct": 99.70509220078343
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "stress",
+      "life_y": 4,
+      "annual_tokens": 3.305242785981141e+16,
+      "energy_t_y": 268679.712,
+      "hardware_t_y": 690102.0,
+      "infrastructure_t_y": 584932.6354999075,
+      "launch_t_y": 5547585.0,
+      "ground_network_t_y": 19169.5,
+      "reentry_t_y": 9257.821656109982,
+      "disposal_t_y": 958.475,
+      "total_t_y": 7120685.144156017,
+      "cohort_t": 28482740.57662407,
+      "cohort_tokens": 1.3220971143924563e+17,
+      "t_per_trillion": 215.4360694578231,
+      "usd_per_trillion": 5027759.256095969,
+      "price_20pct_margin_per_trillion": 6284699.070119961,
+      "availability_assumed": 0.9,
+      "mean_live_fraction": 0.735289346719676,
+      "energy_t_per_trillion": 8.128894892065972,
+      "hardware_t_per_trillion": 20.879010852909175,
+      "infrastructure_t_per_trillion": 17.69711556382004,
+      "launch_t_per_trillion": 167.84198194243191,
+      "ground_network_t_per_trillion": 0.5799725236919215,
+      "reentry_t_per_trillion": 0.28009505671946744,
+      "disposal_t_per_trillion": 0.02899862618459608,
+      "cost_premium_pct": 458.95796120410364
+    }
+  ],
+  "launch": [
+    {
+      "scenario": "optimistic",
+      "life_y": 4,
+      "satellites": 13272,
+      "mass_t": 46740.40006932995,
+      "launches_y": 59.25,
+      "launches_initial": 237,
+      "retired_mass_t_y": 11685.100017332488,
+      "alumina_screen_t_y": 2118.8981364762913,
+      "launch_direct_co2_t": 2200.0,
+      "launch_upstream_tco2e": 400.0,
+      "launch_lox_tco2e": 368.0,
+      "launch_rocket_pad_tco2e": 300,
+      "direct_reentry_co2_t_y": 2142.2683365109565,
+      "unquantified": "BC, high-altitude H2O, NOx, metal aerosols, ozone and debris; no GWP assigned"
+    },
+    {
+      "scenario": "central",
+      "life_y": 4,
+      "satellites": 23549,
+      "mass_t": 82933.218899386,
+      "launches_y": 140.25,
+      "launches_initial": 561,
+      "retired_mass_t_y": 20733.3047248465,
+      "alumina_screen_t_y": 3759.6392567721655,
+      "launch_direct_co2_t": 3514.5,
+      "launch_upstream_tco2e": 639.0,
+      "launch_lox_tco2e": 368.0,
+      "launch_rocket_pad_tco2e": 300,
+      "direct_reentry_co2_t_y": 3801.105866221859,
+      "unquantified": "BC, high-altitude H2O, NOx, metal aerosols, ozone and debris; no GWP assigned"
+    },
+    {
+      "scenario": "stress",
+      "life_y": 4,
+      "satellites": 38339,
+      "mass_t": 201988.83613330868,
+      "launches_y": 532.5,
+      "launches_initial": 2130,
+      "retired_mass_t_y": 50497.20903332717,
+      "alumina_screen_t_y": 9156.827238043326,
+      "launch_direct_co2_t": 8250.0,
+      "launch_upstream_tco2e": 1500.0,
+      "launch_lox_tco2e": 368.0,
+      "launch_rocket_pad_tco2e": 300,
+      "direct_reentry_co2_t_y": 9257.821656109982,
+      "unquantified": "BC, high-altitude H2O, NOx, metal aerosols, ozone and debris; no GWP assigned"
+    }
+  ],
+  "heat": [
+    {
+      "platform": "DGA largest node",
+      "case": "day",
+      "heat_mw": 278.4557097798626,
+      "width_m": 2000,
+      "wind_m_s": 3,
+      "height_m": 500,
+      "delta_c": 0.0769639883305314,
+      "delta_f": 0.13853517899495654
+    },
+    {
+      "platform": "DGA largest node",
+      "case": "night",
+      "heat_mw": 278.4557097798626,
+      "width_m": 2000,
+      "wind_m_s": 1,
+      "height_m": 100,
+      "delta_c": 1.1544598249579712,
+      "delta_f": 2.078027684924348
+    },
+    {
+      "platform": "DGA largest node",
+      "case": "strong_inversion",
+      "heat_mw": 278.4557097798626,
+      "width_m": 2000,
+      "wind_m_s": 0.5,
+      "height_m": 50,
+      "delta_c": 4.617839299831885,
+      "delta_f": 8.312110739697392
+    },
+    {
+      "platform": "Stratos matched",
+      "case": "day",
+      "heat_mw": 4466.228070175439,
+      "width_m": 10000,
+      "wind_m_s": 3,
+      "height_m": 500,
+      "delta_c": 0.24688933500140625,
+      "delta_f": 0.44440080300253126
+    },
+    {
+      "platform": "Stratos matched",
+      "case": "night",
+      "heat_mw": 4466.228070175439,
+      "width_m": 10000,
+      "wind_m_s": 1,
+      "height_m": 100,
+      "delta_c": 3.7033400250210935,
+      "delta_f": 6.666012045037968
+    },
+    {
+      "platform": "Stratos matched",
+      "case": "strong_inversion",
+      "heat_mw": 4466.228070175439,
+      "width_m": 10000,
+      "wind_m_s": 0.5,
+      "height_m": 50,
+      "delta_c": 14.813360100084374,
+      "delta_f": 26.664048180151873
+    },
+    {
+      "platform": "Stratos 7.5 GW full load",
+      "case": "day",
+      "heat_mw": 13157.894736842107,
+      "width_m": 10000,
+      "wind_m_s": 3,
+      "height_m": 500,
+      "delta_c": 0.7273573652206803,
+      "delta_f": 1.3092432573972246
+    },
+    {
+      "platform": "Stratos 7.5 GW full load",
+      "case": "night",
+      "heat_mw": 13157.894736842107,
+      "width_m": 10000,
+      "wind_m_s": 1,
+      "height_m": 100,
+      "delta_c": 10.910360478310205,
+      "delta_f": 19.63864886095837
+    },
+    {
+      "platform": "Stratos 7.5 GW full load",
+      "case": "strong_inversion",
+      "heat_mw": 13157.894736842107,
+      "width_m": 10000,
+      "wind_m_s": 0.5,
+      "height_m": 50,
+      "delta_c": 43.64144191324082,
+      "delta_f": 78.55459544383348
+    },
+    {
+      "platform": "Stratos 9 GW full load",
+      "case": "day",
+      "heat_mw": 15789.473684210529,
+      "width_m": 10000,
+      "wind_m_s": 3,
+      "height_m": 500,
+      "delta_c": 0.8728288382648164,
+      "delta_f": 1.5710919088766695
+    },
+    {
+      "platform": "Stratos 9 GW full load",
+      "case": "night",
+      "heat_mw": 15789.473684210529,
+      "width_m": 10000,
+      "wind_m_s": 1,
+      "height_m": 100,
+      "delta_c": 13.092432573972246,
+      "delta_f": 23.566378633150045
+    },
+    {
+      "platform": "Stratos 9 GW full load",
+      "case": "strong_inversion",
+      "heat_mw": 15789.473684210529,
+      "width_m": 10000,
+      "wind_m_s": 0.5,
+      "height_m": 50,
+      "delta_c": 52.369730295888985,
+      "delta_f": 94.26551453260018
+    },
+    {
+      "platform": "Orbital compute in orbit",
+      "case": "day",
+      "heat_mw": 0,
+      "width_m": 10000,
+      "wind_m_s": 3,
+      "height_m": 500,
+      "delta_c": 0.0,
+      "delta_f": 0.0
+    },
+    {
+      "platform": "Orbital compute in orbit",
+      "case": "night",
+      "heat_mw": 0,
+      "width_m": 10000,
+      "wind_m_s": 1,
+      "height_m": 100,
+      "delta_c": 0.0,
+      "delta_f": 0.0
+    },
+    {
+      "platform": "Orbital compute in orbit",
+      "case": "strong_inversion",
+      "heat_mw": 0,
+      "width_m": 10000,
+      "wind_m_s": 0.5,
+      "height_m": 50,
+      "delta_c": 0.0,
+      "delta_f": 0.0
+    }
+  ],
+  "noise": [
+    {
+      "platform": "DGA mean node",
+      "distance_m": 500,
+      "source_only_leq_dba": 54.855207585586335,
+      "all_sources_on_dba": 65.68881115164857
+    },
+    {
+      "platform": "DGA largest node",
+      "distance_m": 500,
+      "source_only_leq_dba": 62.07994814956735,
+      "all_sources_on_dba": 72.91355171562958
+    },
+    {
+      "platform": "Stratos matched",
+      "distance_m": 500,
+      "source_only_leq_dba": 78.99607997761271,
+      "all_sources_on_dba": 78.99607997761271
+    },
+    {
+      "platform": "Stratos 7.5 GW",
+      "distance_m": 500,
+      "source_only_leq_dba": 82.98272434427642,
+      "all_sources_on_dba": 82.98272434427642
+    },
+    {
+      "platform": "DGA mean node",
+      "distance_m": 1000,
+      "source_only_leq_dba": 48.8346076723067,
+      "all_sources_on_dba": 59.66821123836894
+    },
+    {
+      "platform": "DGA largest node",
+      "distance_m": 1000,
+      "source_only_leq_dba": 56.05934823628772,
+      "all_sources_on_dba": 66.89295180234996
+    },
+    {
+      "platform": "Stratos matched",
+      "distance_m": 1000,
+      "source_only_leq_dba": 72.97548006433308,
+      "all_sources_on_dba": 72.97548006433308
+    },
+    {
+      "platform": "Stratos 7.5 GW",
+      "distance_m": 1000,
+      "source_only_leq_dba": 76.9621244309968,
+      "all_sources_on_dba": 76.9621244309968
+    },
+    {
+      "platform": "DGA mean node",
+      "distance_m": 2000,
+      "source_only_leq_dba": 42.81400775902709,
+      "all_sources_on_dba": 53.64761132508933
+    },
+    {
+      "platform": "DGA largest node",
+      "distance_m": 2000,
+      "source_only_leq_dba": 50.03874832300811,
+      "all_sources_on_dba": 60.872351889070345
+    },
+    {
+      "platform": "Stratos matched",
+      "distance_m": 2000,
+      "source_only_leq_dba": 66.95488015105347,
+      "all_sources_on_dba": 66.95488015105347
+    },
+    {
+      "platform": "Stratos 7.5 GW",
+      "distance_m": 2000,
+      "source_only_leq_dba": 70.94152451771718,
+      "all_sources_on_dba": 70.94152451771718
+    },
+    {
+      "platform": "DGA mean node",
+      "distance_m": 5000,
+      "source_only_leq_dba": 34.85520758558633,
+      "all_sources_on_dba": 45.688811151648565
+    },
+    {
+      "platform": "DGA largest node",
+      "distance_m": 5000,
+      "source_only_leq_dba": 42.07994814956734,
+      "all_sources_on_dba": 52.91355171562958
+    },
+    {
+      "platform": "Stratos matched",
+      "distance_m": 5000,
+      "source_only_leq_dba": 58.99607997761271,
+      "all_sources_on_dba": 58.99607997761271
+    },
+    {
+      "platform": "Stratos 7.5 GW",
+      "distance_m": 5000,
+      "source_only_leq_dba": 62.98272434427642,
+      "all_sources_on_dba": 62.98272434427642
+    },
+    {
+      "platform": "DGA mean node",
+      "distance_m": 10000,
+      "source_only_leq_dba": 28.834607672306703,
+      "all_sources_on_dba": 39.66821123836894
+    },
+    {
+      "platform": "DGA largest node",
+      "distance_m": 10000,
+      "source_only_leq_dba": 36.05934823628772,
+      "all_sources_on_dba": 46.892951802349955
+    },
+    {
+      "platform": "Stratos matched",
+      "distance_m": 10000,
+      "source_only_leq_dba": 52.975480064333084,
+      "all_sources_on_dba": 52.975480064333084
+    },
+    {
+      "platform": "Stratos 7.5 GW",
+      "distance_m": 10000,
+      "source_only_leq_dba": 56.962124430996795,
+      "all_sources_on_dba": 56.962124430996795
+    }
+  ],
+  "rocket_noise": [
+    {
+      "scenario": "optimistic",
+      "pads": 1,
+      "launches_per_pad_y": 59.25,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 47.738817477467734,
+      "dnl_dba": 50.52635348699602
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 1,
+      "launches_per_pad_y": 59.25,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 57.738817477467734,
+      "dnl_dba": 60.52635348699602
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 1,
+      "launches_per_pad_y": 59.25,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 67.73881747746773,
+      "dnl_dba": 70.52635348699603
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 4,
+      "launches_per_pad_y": 14.8125,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 41.71821756418811,
+      "dnl_dba": 44.5057535737164
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 4,
+      "launches_per_pad_y": 14.8125,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 51.71821756418811,
+      "dnl_dba": 54.5057535737164
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 4,
+      "launches_per_pad_y": 14.8125,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 61.71821756418811,
+      "dnl_dba": 64.5057535737164
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 10,
+      "launches_per_pad_y": 5.925,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 37.738817477467734,
+      "dnl_dba": 40.52635348699602
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 10,
+      "launches_per_pad_y": 5.925,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 47.738817477467734,
+      "dnl_dba": 50.52635348699602
+    },
+    {
+      "scenario": "optimistic",
+      "pads": 10,
+      "launches_per_pad_y": 5.925,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 57.738817477467734,
+      "dnl_dba": 60.52635348699602
+    },
+    {
+      "scenario": "central",
+      "pads": 1,
+      "launches_per_pad_y": 140.25,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 51.48096262992831,
+      "dnl_dba": 54.268498639456595
+    },
+    {
+      "scenario": "central",
+      "pads": 1,
+      "launches_per_pad_y": 140.25,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 61.48096262992831,
+      "dnl_dba": 64.2684986394566
+    },
+    {
+      "scenario": "central",
+      "pads": 1,
+      "launches_per_pad_y": 140.25,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 71.48096262992831,
+      "dnl_dba": 74.26849863945661
+    },
+    {
+      "scenario": "central",
+      "pads": 4,
+      "launches_per_pad_y": 35.0625,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 45.46036271664868,
+      "dnl_dba": 48.24789872617697
+    },
+    {
+      "scenario": "central",
+      "pads": 4,
+      "launches_per_pad_y": 35.0625,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 55.46036271664868,
+      "dnl_dba": 58.24789872617697
+    },
+    {
+      "scenario": "central",
+      "pads": 4,
+      "launches_per_pad_y": 35.0625,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 65.46036271664869,
+      "dnl_dba": 68.24789872617698
+    },
+    {
+      "scenario": "central",
+      "pads": 10,
+      "launches_per_pad_y": 14.025,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 41.48096262992831,
+      "dnl_dba": 44.268498639456595
+    },
+    {
+      "scenario": "central",
+      "pads": 10,
+      "launches_per_pad_y": 14.025,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 51.48096262992831,
+      "dnl_dba": 54.268498639456595
+    },
+    {
+      "scenario": "central",
+      "pads": 10,
+      "launches_per_pad_y": 14.025,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 61.48096262992831,
+      "dnl_dba": 64.2684986394566
+    },
+    {
+      "scenario": "stress",
+      "pads": 1,
+      "launches_per_pad_y": 532.5,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 57.275130051754076,
+      "dnl_dba": 60.062666061282364
+    },
+    {
+      "scenario": "stress",
+      "pads": 1,
+      "launches_per_pad_y": 532.5,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 67.27513005175408,
+      "dnl_dba": 70.06266606128237
+    },
+    {
+      "scenario": "stress",
+      "pads": 1,
+      "launches_per_pad_y": 532.5,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 77.27513005175408,
+      "dnl_dba": 80.06266606128237
+    },
+    {
+      "scenario": "stress",
+      "pads": 4,
+      "launches_per_pad_y": 133.125,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 51.25453013847445,
+      "dnl_dba": 54.04206614800274
+    },
+    {
+      "scenario": "stress",
+      "pads": 4,
+      "launches_per_pad_y": 133.125,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 61.25453013847445,
+      "dnl_dba": 64.04206614800275
+    },
+    {
+      "scenario": "stress",
+      "pads": 4,
+      "launches_per_pad_y": 133.125,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 71.25453013847445,
+      "dnl_dba": 74.04206614800275
+    },
+    {
+      "scenario": "stress",
+      "pads": 10,
+      "launches_per_pad_y": 53.25,
+      "sel_dba_at_10km": 105,
+      "annual_leq_dba": 47.275130051754076,
+      "dnl_dba": 50.062666061282364
+    },
+    {
+      "scenario": "stress",
+      "pads": 10,
+      "launches_per_pad_y": 53.25,
+      "sel_dba_at_10km": 115,
+      "annual_leq_dba": 57.275130051754076,
+      "dnl_dba": 60.062666061282364
+    },
+    {
+      "scenario": "stress",
+      "pads": 10,
+      "launches_per_pad_y": 53.25,
+      "sel_dba_at_10km": 125,
+      "annual_leq_dba": 67.27513005175408,
+      "dnl_dba": 70.06266606128237
+    }
+  ],
+  "dga_direct_air_twh": 8.010571719353846,
+  "dga_largest_node": "Vancouver",
+  "dga_largest_node_direct_air_mw": 278.4557097798626,
+  "central_orbital": {
+    "heat_kw": 192.50000000000003,
+    "solar_m2": 905.8823529411766,
+    "battery_kwh": 0.0,
+    "radiator_m2": 220.96881120597274,
+    "peak_radiator_m2": 315.66973029424673,
+    "mass_kg": 3521.729963029683,
+    "solar_nameplate_kw": 226.47058823529414,
+    "satellites": 23549,
+    "satellites_same_gpu_count": 19048,
+    "total_solar_km2": 21.332623529411766,
+    "total_radiator_km2": 5.203594535089452,
+    "mass_t": 82933.218899386,
+    "initial_launches": 561,
+    "replacement_launches_per_year": 140.25,
+    "satellites_per_launch": 42,
+    "replacement_mass_t_y": 20733.3047248465,
+    "launch_carbon_mt": 0.4978875,
+    "manufacture_extra_mt": 0.2050290708726975,
+    "shared_hardware_mt": 0.423882,
+    "launch_price_parity_usd_kg": {
+      "Digital Gardens": -579.8841573254435,
+      "Stratos-type": -710.670979066003
+    },
+    "fleet_1m_replacement_launches_y": 5952.5,
+    "fleet_1m_mass_t_y": 880432.4907574208
+  }
+}

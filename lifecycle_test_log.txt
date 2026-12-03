@@ -1,0 +1,25 @@
+test_cohort (test_lifecycle_model.TestLifecycle.test_cohort) ... ok
+test_eclipse (test_lifecycle_model.TestLifecycle.test_eclipse) ... ok
+test_four_year (test_lifecycle_model.TestLifecycle.test_four_year) ... ok
+test_gas_vs_dga (test_lifecycle_model.TestLifecycle.test_gas_vs_dga) ... ok
+test_heat (test_lifecycle_model.TestLifecycle.test_heat) ... ok
+test_launch_annualization (test_lifecycle_model.TestLifecycle.test_launch_annualization) ... ok
+test_lifecycle_sum (test_lifecycle_model.TestLifecycle.test_lifecycle_sum) ... ok
+test_matched_service (test_lifecycle_model.TestLifecycle.test_matched_service) ... ok
+test_no_negative_carbon (test_lifecycle_model.TestLifecycle.test_no_negative_carbon) ... ok
+test_noise (test_lifecycle_model.TestLifecycle.test_noise) ... ok
+test_propulsion (test_lifecycle_model.TestLifecycle.test_propulsion) ... ok
+test_radiation (test_lifecycle_model.TestLifecycle.test_radiation) ... ok
+test_common_benchmark (test_community_ledger.TestCommunityLedger.test_common_benchmark) ... ok
+test_full (test_community_ledger.TestCommunityLedger.test_full) ... ok
+test_gross (test_community_ledger.TestCommunityLedger.test_gross) ... ok
+test_no_credit (test_community_ledger.TestCommunityLedger.test_no_credit) ... ok
+test_no_seaweed (test_community_ledger.TestCommunityLedger.test_no_seaweed) ... ok
+test_orbital_grid (test_community_ledger.TestCommunityLedger.test_orbital_grid) ... ok
+test_restrictive (test_community_ledger.TestCommunityLedger.test_restrictive) ... ok
+test_uncertainty (test_community_ledger.TestCommunityLedger.test_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.187s
+
+OK

@@ -1,0 +1,7 @@
+{
+ "tokens_per_equivalent_gpu_second":1000, "token_sensitivity":[250,500,1000,2000],
+ "ground_facility_embodied_t_per_kw":0.3,"ground_facility_life_y":20,"gas_plant_embodied_t_per_kw":0.15,"gas_plant_life_y":30,"ground_hardware_disposal_t_per_gpu":0.1,"ground_network_embodied_t_per_gpu_y":0.02,
+ "orbital_ground_kw_per_sat":2,"ground_grid_kg_per_kwh":0.4,"orbital_ground_embodied_t_per_sat_y":0.5,"satellite_oxidized_carbon_mass_fraction":0.05,"satellite_aluminum_fraction":0.30,"aluminum_oxidized_fraction":0.32,"deorbit_ground_t_per_sat":0.1,"launch_lox_kg":4600000,"lox_kwh_kg":0.2,"launch_methane_kg":{"optimistic":800000,"central":1278000,"stress":3000000},"launch_upstream_kgco2e_per_kg":0.5,"rocket_and_pad_allocated_t_per_launch":300,
+ "air_density_kg_m3":1.2,"air_cp_j_kg_k":1005,"stratos_plume_width_m":10000,"dga_plume_width_m":2000,"mixing_cases":{"day":{"wind_m_s":3,"mixing_height_m":500},"night":{"wind_m_s":1,"mixing_height_m":100},"strong_inversion":{"wind_m_s":0.5,"mixing_height_m":50}},
+ "noise_100mw_dga_pumps_lwa_db":103,"noise_100mw_dga_fans_lwa_db":115,"noise_100mw_stratos_cooling_lwa_db":120,"noise_100mw_gas_lwa_db":125,"dga_fan_duty":0.35,"dga_backup_lwa_per_100mw_db":125,"dga_backup_duty":0.05,"ground_distance_m":[500,1000,2000,5000,10000],"launch_sel_at_10km_dba":[105,115,125],"launch_pad_counts":[1,4,10],"launch_night_fraction":0.1
+}

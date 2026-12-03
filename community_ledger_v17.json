@@ -1,0 +1,1530 @@
+{
+  "gross_mt_y": 2.214893680107813,
+  "full_credit_mt_y": 3.3661077657351104,
+  "financed_credit_mt_y": 0.6404371751650735,
+  "seaweed_mt_y": 0.9736199450469921,
+  "main": [
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 3.3661077657351104,
+      "net_mt_y": -1.1512140856272972,
+      "net_t_per_trillion": -34.830523563305356,
+      "break_even_extra_mt_y": 1.1512140856272972
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.725670590570037,
+      "net_mt_y": -0.5107769104622237,
+      "net_t_per_trillion": -15.453795638499916,
+      "break_even_extra_mt_y": 0.5107769104622237
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.3924878206881184,
+      "net_mt_y": -0.1775941405803052,
+      "net_t_per_trillion": -5.373194243724611,
+      "break_even_extra_mt_y": 0.1775941405803052
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.752050645523045,
+      "net_mt_y": 0.4628430345847683,
+      "net_t_per_trillion": 14.00353368108083,
+      "break_even_extra_mt_y": -0.4628430345847683
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.214893680107813,
+      "net_t_per_trillion": 67.01264993050746,
+      "break_even_extra_mt_y": -2.214893680107813
+    }
+  ],
+  "credit_sensitivity": [
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.6830538828675552,
+      "net_mt_y": 0.531839797240258,
+      "net_t_per_trillion": 16.09106318360105,
+      "break_even_extra_mt_y": -0.531839797240258
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.524580824301333,
+      "net_mt_y": -0.3096871441935196,
+      "net_t_per_trillion": -9.369730189852154,
+      "break_even_extra_mt_y": 0.3096871441935196
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 3.3661077657351104,
+      "net_mt_y": -1.1512140856272972,
+      "net_t_per_trillion": -34.830523563305356,
+      "break_even_extra_mt_y": 1.1512140856272972
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.6830538828675552,
+      "net_mt_y": 0.6318397972402581,
+      "net_t_per_trillion": 19.116610212442886,
+      "break_even_extra_mt_y": -0.531839797240258
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.524580824301333,
+      "net_mt_y": -0.20968714419351953,
+      "net_t_per_trillion": -6.344183161010319,
+      "break_even_extra_mt_y": 0.3096871441935196
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 3.3661077657351104,
+      "net_mt_y": -1.0512140856272971,
+      "net_t_per_trillion": -31.804976534463524,
+      "break_even_extra_mt_y": 1.1512140856272972
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.6830538828675552,
+      "net_mt_y": 0.781839797240258,
+      "net_t_per_trillion": 23.65493075570563,
+      "break_even_extra_mt_y": -0.531839797240258
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.524580824301333,
+      "net_mt_y": -0.059687144193519615,
+      "net_t_per_trillion": -1.805862617747573,
+      "break_even_extra_mt_y": 0.3096871441935196
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 3.3661077657351104,
+      "net_mt_y": -0.9012140856272972,
+      "net_t_per_trillion": -27.26665599120078,
+      "break_even_extra_mt_y": 1.1512140856272972
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.6830538828675552,
+      "net_mt_y": 1.031839797240258,
+      "net_t_per_trillion": 31.218798327810212,
+      "break_even_extra_mt_y": -0.531839797240258
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.524580824301333,
+      "net_mt_y": 0.19031285580648039,
+      "net_t_per_trillion": 5.758004954357008,
+      "break_even_extra_mt_y": 0.3096871441935196
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 3.3661077657351104,
+      "net_mt_y": -0.6512140856272972,
+      "net_t_per_trillion": -19.702788419096198,
+      "break_even_extra_mt_y": 1.1512140856272972
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.6830538828675552,
+      "net_mt_y": 1.531839797240258,
+      "net_t_per_trillion": 46.346533472019374,
+      "break_even_extra_mt_y": -0.531839797240258
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.524580824301333,
+      "net_mt_y": 0.6903128558064804,
+      "net_t_per_trillion": 20.88574009856617,
+      "break_even_extra_mt_y": 0.3096871441935196
+    },
+    {
+      "case": "full reported credit",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 3.3661077657351104,
+      "net_mt_y": -0.1512140856272972,
+      "net_t_per_trillion": -4.575053274887035,
+      "break_even_extra_mt_y": 1.1512140856272972
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3628352952850185,
+      "net_mt_y": 0.8520583848227947,
+      "net_t_per_trillion": 25.779427146003773,
+      "break_even_extra_mt_y": -0.8520583848227947
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.044252942927528,
+      "net_mt_y": 0.17064073718028538,
+      "net_t_per_trillion": 5.162815753751924,
+      "break_even_extra_mt_y": -0.17064073718028538
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.725670590570037,
+      "net_mt_y": -0.5107769104622237,
+      "net_t_per_trillion": -15.453795638499916,
+      "break_even_extra_mt_y": 0.5107769104622237
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3628352952850185,
+      "net_mt_y": 0.9520583848227948,
+      "net_t_per_trillion": 28.804974174845608,
+      "break_even_extra_mt_y": -0.8520583848227947
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.044252942927528,
+      "net_mt_y": 0.2706407371802855,
+      "net_t_per_trillion": 8.188362782593758,
+      "break_even_extra_mt_y": -0.17064073718028538
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.725670590570037,
+      "net_mt_y": -0.41077691046222364,
+      "net_t_per_trillion": -12.42824860965808,
+      "break_even_extra_mt_y": 0.5107769104622237
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3628352952850185,
+      "net_mt_y": 1.1020583848227947,
+      "net_t_per_trillion": 33.34329471810835,
+      "break_even_extra_mt_y": -0.8520583848227947
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.044252942927528,
+      "net_mt_y": 0.4206407371802854,
+      "net_t_per_trillion": 12.726683325856506,
+      "break_even_extra_mt_y": -0.17064073718028538
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.725670590570037,
+      "net_mt_y": -0.26077691046222373,
+      "net_t_per_trillion": -7.889928066395336,
+      "break_even_extra_mt_y": 0.5107769104622237
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3628352952850185,
+      "net_mt_y": 1.3520583848227947,
+      "net_t_per_trillion": 40.90716229021293,
+      "break_even_extra_mt_y": -0.8520583848227947
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.044252942927528,
+      "net_mt_y": 0.6706407371802854,
+      "net_t_per_trillion": 20.290550897961086,
+      "break_even_extra_mt_y": -0.17064073718028538
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.725670590570037,
+      "net_mt_y": -0.010776910462223732,
+      "net_t_per_trillion": -0.3260604942907547,
+      "break_even_extra_mt_y": 0.5107769104622237
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3628352952850185,
+      "net_mt_y": 1.8520583848227947,
+      "net_t_per_trillion": 56.03489743442209,
+      "break_even_extra_mt_y": -0.8520583848227947
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.044252942927528,
+      "net_mt_y": 1.1706407371802854,
+      "net_t_per_trillion": 35.418286042170244,
+      "break_even_extra_mt_y": -0.17064073718028538
+    },
+    {
+      "case": "exclude financed credits",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.725670590570037,
+      "net_mt_y": 0.48922308953777627,
+      "net_t_per_trillion": 14.801674649918407,
+      "break_even_extra_mt_y": 0.5107769104622237
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.1962439103440592,
+      "net_mt_y": 1.018649769763754,
+      "net_t_per_trillion": 30.819727843391423,
+      "break_even_extra_mt_y": -1.018649769763754
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.7943658655160888,
+      "net_mt_y": 0.4205278145917244,
+      "net_t_per_trillion": 12.723266799833407,
+      "break_even_extra_mt_y": -0.4205278145917244
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.3924878206881184,
+      "net_mt_y": -0.1775941405803052,
+      "net_t_per_trillion": -5.373194243724611,
+      "break_even_extra_mt_y": 0.1775941405803052
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.1962439103440592,
+      "net_mt_y": 1.118649769763754,
+      "net_t_per_trillion": 33.84527487223326,
+      "break_even_extra_mt_y": -1.018649769763754
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.7943658655160888,
+      "net_mt_y": 0.5205278145917245,
+      "net_t_per_trillion": 15.748813828675242,
+      "break_even_extra_mt_y": -0.4205278145917244
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.3924878206881184,
+      "net_mt_y": -0.07759414058030512,
+      "net_t_per_trillion": -2.347647214882776,
+      "break_even_extra_mt_y": 0.1775941405803052
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.1962439103440592,
+      "net_mt_y": 1.268649769763754,
+      "net_t_per_trillion": 38.383595415496,
+      "break_even_extra_mt_y": -1.018649769763754
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.7943658655160888,
+      "net_mt_y": 0.6705278145917244,
+      "net_t_per_trillion": 20.287134371937988,
+      "break_even_extra_mt_y": -0.4205278145917244
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.3924878206881184,
+      "net_mt_y": 0.0724058594196948,
+      "net_t_per_trillion": 2.1906733283799698,
+      "break_even_extra_mt_y": 0.1775941405803052
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.1962439103440592,
+      "net_mt_y": 1.518649769763754,
+      "net_t_per_trillion": 45.94746298760059,
+      "break_even_extra_mt_y": -1.018649769763754
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.7943658655160888,
+      "net_mt_y": 0.9205278145917244,
+      "net_t_per_trillion": 27.85100194404257,
+      "break_even_extra_mt_y": -0.4205278145917244
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.3924878206881184,
+      "net_mt_y": 0.3224058594196948,
+      "net_t_per_trillion": 9.754540900484551,
+      "break_even_extra_mt_y": 0.1775941405803052
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.1962439103440592,
+      "net_mt_y": 2.018649769763754,
+      "net_t_per_trillion": 61.07519813180975,
+      "break_even_extra_mt_y": -1.018649769763754
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.7943658655160888,
+      "net_mt_y": 1.4205278145917244,
+      "net_t_per_trillion": 42.97873708825173,
+      "break_even_extra_mt_y": -0.4205278145917244
+    },
+    {
+      "case": "exclude Asparagopsis",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 2.3924878206881184,
+      "net_mt_y": 0.8224058594196948,
+      "net_t_per_trillion": 24.88227604469371,
+      "break_even_extra_mt_y": 0.1775941405803052
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.8760253227615225,
+      "net_mt_y": 1.3388683573462907,
+      "net_t_per_trillion": 40.508091805794145,
+      "break_even_extra_mt_y": -1.3388683573462907
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3140379841422836,
+      "net_mt_y": 0.9008556959655296,
+      "net_t_per_trillion": 27.25581274343749,
+      "break_even_extra_mt_y": -0.9008556959655296
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.752050645523045,
+      "net_mt_y": 0.4628430345847683,
+      "net_t_per_trillion": 14.00353368108083,
+      "break_even_extra_mt_y": -0.4628430345847683
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.8760253227615225,
+      "net_mt_y": 1.4388683573462908,
+      "net_t_per_trillion": 43.53363883463598,
+      "break_even_extra_mt_y": -1.3388683573462907
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3140379841422836,
+      "net_mt_y": 1.0008556959655297,
+      "net_t_per_trillion": 30.281359772279327,
+      "break_even_extra_mt_y": -0.9008556959655296
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.752050645523045,
+      "net_mt_y": 0.5628430345847684,
+      "net_t_per_trillion": 17.029080709922667,
+      "break_even_extra_mt_y": -0.4628430345847683
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.8760253227615225,
+      "net_mt_y": 1.5888683573462907,
+      "net_t_per_trillion": 48.07195937789873,
+      "break_even_extra_mt_y": -1.3388683573462907
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3140379841422836,
+      "net_mt_y": 1.1508556959655296,
+      "net_t_per_trillion": 34.81968031554207,
+      "break_even_extra_mt_y": -0.9008556959655296
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.752050645523045,
+      "net_mt_y": 0.7128430345847683,
+      "net_t_per_trillion": 21.567401253185412,
+      "break_even_extra_mt_y": -0.4628430345847683
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.8760253227615225,
+      "net_mt_y": 1.8388683573462907,
+      "net_t_per_trillion": 55.635826950003306,
+      "break_even_extra_mt_y": -1.3388683573462907
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3140379841422836,
+      "net_mt_y": 1.4008556959655296,
+      "net_t_per_trillion": 42.38354788764665,
+      "break_even_extra_mt_y": -0.9008556959655296
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.752050645523045,
+      "net_mt_y": 0.9628430345847683,
+      "net_t_per_trillion": 29.131268825289993,
+      "break_even_extra_mt_y": -0.4628430345847683
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.8760253227615225,
+      "net_mt_y": 2.338868357346291,
+      "net_t_per_trillion": 70.76356209421247,
+      "break_even_extra_mt_y": -1.3388683573462907
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.3140379841422836,
+      "net_mt_y": 1.9008556959655296,
+      "net_t_per_trillion": 57.51128303185581,
+      "break_even_extra_mt_y": -0.9008556959655296
+    },
+    {
+      "case": "exclude financed and Asparagopsis",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 1.752050645523045,
+      "net_mt_y": 1.4628430345847683,
+      "net_t_per_trillion": 44.259003969499155,
+      "break_even_extra_mt_y": -0.4628430345847683
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.214893680107813,
+      "net_t_per_trillion": 67.01264993050746,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.214893680107813,
+      "net_t_per_trillion": 67.01264993050746,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.214893680107813,
+      "net_t_per_trillion": 67.01264993050746,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.3148936801078133,
+      "net_t_per_trillion": 70.03819695934929,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.3148936801078133,
+      "net_t_per_trillion": 70.03819695934929,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.1,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.3148936801078133,
+      "net_t_per_trillion": 70.03819695934929,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.464893680107813,
+      "net_t_per_trillion": 74.57651750261203,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.464893680107813,
+      "net_t_per_trillion": 74.57651750261203,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.25,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.464893680107813,
+      "net_t_per_trillion": 74.57651750261203,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.714893680107813,
+      "net_t_per_trillion": 82.14038507471662,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.714893680107813,
+      "net_t_per_trillion": 82.14038507471662,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 0.5,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 2.714893680107813,
+      "net_t_per_trillion": 82.14038507471662,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.5,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 3.214893680107813,
+      "net_t_per_trillion": 97.26812021892579,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 0.75,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 3.214893680107813,
+      "net_t_per_trillion": 97.26812021892579,
+      "break_even_extra_mt_y": -2.214893680107813
+    },
+    {
+      "case": "no credit",
+      "additional_program_mt_y": 1.0,
+      "credit_realization": 1.0,
+      "gross_mt_y": 2.214893680107813,
+      "credit_mt_y": 0.0,
+      "net_mt_y": 3.214893680107813,
+      "net_t_per_trillion": 97.26812021892579,
+      "break_even_extra_mt_y": -2.214893680107813
+    }
+  ],
+  "orbital_sensitivity": [
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 21.068249795096687,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 16.85459983607735,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 25.438112500548108,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 20.350490000438487,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 34.17783791145094,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 27.342270329160755,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 45.83080512598806,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 36.66464410079045,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 24.588605775627,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 19.6708846205016,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 28.958468481078413,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 23.16677478486273,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 37.69819389198125,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 30.158555113585003,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 49.35116110651837,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 39.480928885214695,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 27.84506183216419,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 22.276049465731354,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 32.21492453761561,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 25.77193963009249,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 40.95464994851844,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 32.763719958814754,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 52.607617163055565,
+      "usd_per_trillion": 1030596.6547293988
+    },
+    {
+      "scenario": "optimistic",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 42.08609373044445,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 49.56834275512,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 39.654674204096004,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 57.322341991759316,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 45.857873593407454,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 72.83034046503793,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 58.26427237203035,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 93.50767176274276,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 74.80613741019421,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 56.21125293474845,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 44.969002347798764,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 63.96525217138775,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 51.17220173711021,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 79.47325064466638,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 63.57860051573311,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 100.15058194237122,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 80.12046555389698,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 62.35618407441829,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 49.884947259534634,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 70.1101833110576,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 56.08814664884608,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 85.61818178433623,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 68.49454542746899,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 106.29551308204107,
+      "usd_per_trillion": 2245403.9379791385
+    },
+    {
+      "scenario": "central",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 85.03641046563285,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 255.0480155917134,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 204.03841247337073,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 277.16941004648845,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 221.73552803719076,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 321.41219895603854,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 257.12975916483083,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 380.40258416877197,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.07568830169257036,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 304.3220673350176,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 269.29508682227885,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 215.4360694578231,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 291.4164812770539,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 233.13318502164313,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 335.6592701866039,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 268.52741614928317,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 394.64965539933746,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.4,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 315.71972431947,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 282.47414077400526,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 15,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 225.97931261920422,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 304.59553522878036,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 30,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 243.67642818302429,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 348.8383241383304,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 60,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 279.0706593106643,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 0.8,
+      "t_per_trillion": 407.8287093510639,
+      "usd_per_trillion": 6284699.070119961
+    },
+    {
+      "scenario": "stress",
+      "ground_grid_kg_kwh": 0.7,
+      "spacecraft_kgco2e_kg": 100,
+      "relative_output_multiplier": 1.0,
+      "t_per_trillion": 326.2629674808511,
+      "usd_per_trillion": 5027759.256095969
+    }
+  ],
+  "benchmark": [
+    {
+      "platform": "Digital Gardens",
+      "scenario": "central",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 404.1741164159904,
+      "usd_per_trillion": 6227322.260909947
+    },
+    {
+      "platform": "Digital Gardens",
+      "scenario": "central",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 64.66785862655847,
+      "usd_per_trillion": 996371.5617455913
+    },
+    {
+      "platform": "Stratos-type",
+      "scenario": "central",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 1570.282794581151,
+      "usd_per_trillion": 5621799.407402216
+    },
+    {
+      "platform": "Stratos-type",
+      "scenario": "central",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 251.24524713298416,
+      "usd_per_trillion": 899487.9051843546
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "optimistic",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 122.94302887813498,
+      "usd_per_trillion": 5152983.2736469945
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "optimistic",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 19.6708846205016,
+      "usd_per_trillion": 824477.3237835191
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "central",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 281.05626467374225,
+      "usd_per_trillion": 11227019.689895693
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "central",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 44.969002347798764,
+      "usd_per_trillion": 1796323.1503833109
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "stress",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 1346.4754341113944,
+      "usd_per_trillion": 31423495.350599807
+    },
+    {
+      "platform": "SpaceXAI / Starmind",
+      "scenario": "stress",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 215.4360694578231,
+      "usd_per_trillion": 5027759.256095969
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "full reported credit",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": -217.69077227065844,
+      "usd_per_trillion": 6227322.260909947
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "full reported credit",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": -34.830523563305356,
+      "usd_per_trillion": 996371.5617455913
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "exclude financed credits",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": -96.58622274062448,
+      "usd_per_trillion": 6227322.260909947
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "exclude financed credits",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": -15.453795638499916,
+      "usd_per_trillion": 996371.5617455913
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "exclude Asparagopsis",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": -33.58246402327882,
+      "usd_per_trillion": 6227322.260909947
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "exclude Asparagopsis",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": -5.373194243724611,
+      "usd_per_trillion": 996371.5617455913
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "exclude financed and Asparagopsis",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 87.52208550675519,
+      "usd_per_trillion": 6227322.260909947
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "exclude financed and Asparagopsis",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 14.00353368108083,
+      "usd_per_trillion": 996371.5617455913
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "no credit",
+      "tokens_per_gpu_s": 160,
+      "t_per_trillion": 418.8290620656717,
+      "usd_per_trillion": 6227322.260909947
+    },
+    {
+      "platform": "DGA consequential",
+      "scenario": "no credit",
+      "tokens_per_gpu_s": 1000,
+      "t_per_trillion": 67.01264993050746,
+      "usd_per_trillion": 996371.5617455913
+    }
+  ]
+}

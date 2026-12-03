@@ -1,0 +1,4 @@
+state,inventory_date,milk_cows,cattle_on_feed,source
+Washington,2026-01-01,235000,275000,https://sb.nass.usda.gov/Quick_Stats/Ag_Overview/stateOverview.php?state=WASHINGTON
+Oregon,2026-01-01,120000,,https://sb.nass.usda.gov/Quick_Stats/Ag_Overview/stateOverview.php?state=OREGON
+Idaho,2026-01-01,725000,355000,https://sb.nass.usda.gov/Quick_Stats/Ag_Overview/stateOverview.php?state=IDAHO
