@@ -1,0 +1,11 @@
+# Response to v1.8 referee — v1.9
+- Publication/DOI: open. The availability statement accurately identifies the revised archive as not yet deposited. No GitHub push or DOI has been claimed.
+- Submission folder: only three current TIFF figures, manuscript, supplement and cover letter. At author's explicit request, three proposed marks are embedded in the supplement, not loose uploads; editor permission or removal may be necessary.
+- Cover letter: shortened and stripped of promotional cannabis claims; jurisdiction-specific removability retained. Regulatory detail remains supplementary.
+- Stratos capacity: operator-reported planned capacity is distinguished from independently verified specifications; Utah water record is not represented as read if unavailable.
+- Four-year carbon/cost lifetime: matched across all cases, with favorable and stress carbon rerun. Favorable orbital cost is explicitly lowest under its assumptions. Credit realization thresholds are calculated.
+- Regional cattle: multi-state catchment and conditional adoption, not Washington alone.
+- References and AI: revised attribution and MLPerf benchmark source; AI model/version identified. Remaining bibliography and editorial compliance should be checked by author; no assertion of acceptance.
+- Repository: updated v1.9 README, changelog, canonical combined output and rerun entrypoint.
+- Author additions: conditional fire-protected timber and permanent end-of-life carbon storage; no hypothetical reduction assigned to comparator baselines without documented implementation. Additional timber credits outside compute are screened separately. Washington specialty crops and branded honey are a prospective pilot, not counted as realized revenues or carbon credits. Existing baseline revenues retained without double counting.
+- Verification: 32 comparative tests passed; original weather results preserved from prior verified v1.7 rerun. New scenarios are estimates requiring supplier, structural, regulatory, ecological and market evidence.
