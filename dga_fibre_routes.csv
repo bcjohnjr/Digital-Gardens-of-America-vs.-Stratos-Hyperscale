@@ -1,0 +1,21 @@
+corridor,a,b,route_km,one_way_ms,amplifier_huts,capacity_tbps,diverse
+I-5 Longview-Kelso,Longview,Kelso,2.724253374275447,0.01834884153394969,0,409.6,False
+I-5 Kelso-Kalama,Kelso,Kalama,17.709074137828914,0.09177446327536169,0,409.6,False
+I-5 Kalama-Woodland,Kalama,Woodland,15.349798371841814,0.0802140120220249,0,409.6,False
+I-5 Woodland-Ridgefield,Woodland,Ridgefield,10.886316586342593,0.05834295127307871,0,409.6,False
+I-5 Ridgefield-Vancouver,Ridgefield,Vancouver,22.95229061477955,0.11746622401241981,0,409.6,False
+SR-14 Vancouver-Camas,Vancouver,Camas,23.36443264913441,0.11948571998075862,0,409.6,False
+SR-14 Camas-Washougal,Camas,Washougal,4.052923408451612,0.0248593247014129,0,409.6,False
+SR-14 Washougal-North Bonneville,Washougal,North Bonneville,34.740846484905916,0.17523014777603899,0,409.6,False
+SR-14 North Bonneville-Stevenson,North Bonneville,Stevenson,10.032995248115089,0.05416167671576393,0,409.6,False
+SR-14 Stevenson-White Salmon,Stevenson,White Salmon,34.49151612377846,0.17400842900651448,0,409.6,False
+SR-14 White Salmon-Bingen,White Salmon,Bingen,2.3173447929069084,0.016354989485243852,0,409.6,False
+SR-14 north bank Bingen-Kennewick,Bingen,Kennewick,224.95297421506208,1.1072695736538043,2,409.6,False
+I-84 south bank Bingen-Kennewick (diverse),Bingen,Kennewick,239.26949505116963,1.177420525750731,2,409.6,True
+Tri-Cities Kennewick-Pasco,Kennewick,Pasco,4.675688830200958,0.0279108752679847,0,409.6,False
+Tri-Cities Kennewick-Richland,Kennewick,Richland,15.45173918981137,0.08071352203007573,0,409.6,False
+Tri-Cities Richland-Pasco,Richland,Pasco,16.50762728974772,0.08588737371976383,0,409.6,False
+I-82 Richland-Prosser,Richland,Prosser,42.18398208922653,0.21170151223721,0,409.6,False
+I-82 Prosser-Sunnyside,Prosser,Sunnyside,25.099174818608336,0.12798595661118084,0,409.6,False
+I-82 Sunnyside-Yakima,Sunnyside,Yakima,55.98894231346898,0.27934581733599806,0,409.6,False
+US-97 Yakima-Bingen (ring closure),Yakima,Bingen,179.05891630733373,0.8823886899059354,2,409.6,True

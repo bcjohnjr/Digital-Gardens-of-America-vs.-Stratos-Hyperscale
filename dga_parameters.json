@@ -1,0 +1,1299 @@
+{
+ "_about": "Every number used by dga_model.py. 'src' = sourced (see manuscript reference number); 'asm' = author screening assumption, not a measurement or market quote. Edit here, never in code.",
+ "years": [
+  2010,
+  2025
+ ],
+ "stratos": {
+  "generation_nameplate_gw": {
+   "v": 7.5,
+   "src": "KSL/Deseret Oct 2026, water-right change application: fifteen 500-MW blocks [9]"
+  },
+  "full_build_demand_gw": {
+   "v": 9.0,
+   "src": "Deseret News 18 Nov 2026; CS Monitor Sep 2026 [6,8]"
+  },
+  "average_output_fraction": {
+   "v": 0.85,
+   "asm": "annual mean output / nameplate"
+  },
+  "ccgt_hhv_efficiency": {
+   "v": 0.57,
+   "asm": "same stipulation as Wonder Valley study; best-in-class CCGT"
+  },
+  "recip_engine_hhv_efficiency": {
+   "v": 0.44,
+   "asm": "application Exhibit B also describes a reciprocating-engine facility [9]"
+  },
+  "co2_kg_per_mmbtu": {
+   "v": 52.91,
+   "src": "US EPA 40 CFR 98 Table C-1, natural gas"
+  },
+  "ch4_leak_fraction": {
+   "v": 0.01,
+   "asm": "central upstream leakage, share of produced gas"
+  },
+  "ch4_leak_fraction_high": {
+   "v": 0.023,
+   "src": "Alvarez et al., Science 2018 (2.3% of gross U.S. production)"
+  },
+  "ch4_kg_per_mmbtu_gas": {
+   "v": 18.5,
+   "asm": "pipeline gas ~1,037 Btu/scf, ~0.0192 kg CH4/scf"
+  },
+  "ch4_gwp100": {
+   "v": 29.8,
+   "src": "IPCC AR6 WG1 Table 7.15, fossil CH4"
+  },
+  "operating_jobs": {
+   "v": 4850,
+   "src": "water-right application as reported by KSL: 11 clusters x 400 + 15 blocks x 30 [9]"
+  },
+  "developer_water_gal_per_mwh": {
+   "v": 2.0,
+   "src": "developer statement reported by KSL [9]; disputed by B. Abbott"
+  },
+  "land_campus_acres": {
+   "v": 10000,
+   "src": "application: ~10,000-acre campus, ~2,500-acre footprint [9]; 40,000 acres originally announced"
+  },
+  "dry_cooled_ngcc_gal_per_mwh_range": {
+   "v": [
+    0,
+    4
+   ],
+   "src": "UCS table after Macknick et al. 2011/2012: NGCC dry cooling consumption 0-4 gal/MWh; recirculating 130-300"
+  }
+ },
+ "dga": {
+  "facility_load_factor": {
+   "v": 0.85,
+   "asm": "mean facility draw / listed node MW"
+  },
+  "it_share_of_facility": {
+   "v": 0.87,
+   "asm": "PUE ~1.15"
+  },
+  "liquid_heat_capture_fraction": {
+   "v": 0.75,
+   "asm": "share of facility electricity recovered as ~45 C liquid-loop heat"
+  },
+  "supply_temp_c": {
+   "v": 60.0,
+   "src": "warm-water direct liquid cooling outlet; no heat pumps anywhere in DGA (v1.5)"
+  },
+  "return_loop_temp_c": {
+   "v": 30.0,
+   "src": "loop return after the heat-use cascade"
+  },
+  "dry_cooler_fan_kwh_per_kwh_th": {
+   "v": 0.02,
+   "asm": "fan power for air rejection when the river limit binds"
+  },
+  "wind_turbine_mw": {
+   "v": 8.0,
+   "asm": "8-MW class, 120 m hub, generic IEC class II curve"
+  },
+  "wind_losses": {
+   "v": 0.12,
+   "asm": "wake, availability, electrical"
+  },
+  "pv_dc_ac_derate": {
+   "v": 0.84,
+   "asm": "inverter, soiling, wiring, mismatch"
+  },
+  "pv_temp_coeff_per_c": {
+   "v": -0.0035,
+   "asm": "crystalline Si"
+  },
+  "battery_rte": {
+   "v": 0.88,
+   "asm": "round trip"
+  },
+  "battery_hours": {
+   "v": 4.0,
+   "asm": "energy / power"
+  },
+  "grid_import_cap_mw": {
+   "v": 1200.0,
+   "asm": "firm import right across the network"
+  },
+  "grid_export_cap_mw": {
+   "v": 1500.0,
+   "asm": "surplus sale limit"
+  },
+  "grid_import_kg_per_kwh": {
+   "v": 0.25,
+   "asm": "Pacific Northwest marginal import, central; sensitivity 0.10-0.45"
+  },
+  "grid_sale_usd_per_mwh": {
+   "v": 40.0,
+   "asm": "mean realised Mid-C surplus price"
+  },
+  "backup_engine_mw": {
+   "v": 1800.0,
+   "asm": "renewable-fuel engine fleet across nodes; sized from the 2010-2025 adequacy screen"
+  },
+  "engine_efficiency": {
+   "v": 0.42,
+   "asm": "HHV-equivalent electrical efficiency"
+  },
+  "biogas_gwh_th_per_year": {
+   "v": 0,
+   "asm": "computed from digester feed below"
+  },
+  "hvo_ml_per_year_cap": {
+   "v": 600.0,
+   "asm": "procurable/stored HVO in the worst year (cap, not mean use)"
+  },
+  "b100_ml_per_year_cap": {
+   "v": 40.0,
+   "asm": "procurable biodiesel, million litres"
+  },
+  "hvo_mj_per_l": {
+   "v": 34.4,
+   "src": "Neste HVO LHV ~44 MJ/kg x 0.78 kg/L"
+  },
+  "b100_mj_per_l": {
+   "v": 33.0,
+   "src": "biodiesel LHV ~37.5 MJ/kg x 0.88 kg/L"
+  },
+  "hvo_gco2e_per_mj": {
+   "v": 25.0,
+   "asm": "waste-oil HVO pathway (same as Wonder Valley study)"
+  },
+  "b100_gco2e_per_mj": {
+   "v": 20.0,
+   "asm": "waste-oil biodiesel pathway"
+  },
+  "biogas_gco2e_per_mj": {
+   "v": 10.0,
+   "asm": "food/fish-waste digester RNG incl. leakage"
+  },
+  "wind_lifecycle_g_per_kwh": {
+   "v": 12.0,
+   "src": "NREL LCA harmonisation median (onshore wind ~13)"
+  },
+  "pv_lifecycle_g_per_kwh": {
+   "v": 35.0,
+   "src": "NREL LCA harmonisation (c-Si ~40); newer modules lower"
+  },
+  "battery_kgco2e_per_kwh_cap": {
+   "v": 80.0,
+   "asm": "LFP, cradle-to-gate, 15-yr life"
+  },
+  "battery_life_years": {
+   "v": 15.0,
+   "asm": ""
+  },
+  "wind_max_gw": {
+   "v": 7.0,
+   "asm": "sum of dga_wind_sites max_gw"
+  },
+  "screening_wind_cf": {
+   "v": 0.33,
+   "asm": "pre-dispatch only"
+  },
+  "screening_pv_cf": {
+   "v": 0.16,
+   "asm": "pre-dispatch only"
+  },
+  "wind_target_cf": {
+   "v": 0.32,
+   "src": "NW Power & Conservation Council: ~9,000 MW Northwest wind = 2,880 aMW (2017) -> 32%; ERA5 speeds scaled uniformly to match (Staffell & Pfenninger 2016 method)"
+  },
+  "wind_target_cf_low": {
+   "v": 0.28,
+   "asm": "calibration sensitivity"
+  },
+  "flex_compute_share": {
+   "v": 0.5,
+   "asm": "share of facility load that can pause (batch/training) in shortage hours"
+  },
+  "flex_max_annual_share": {
+   "v": 0.01,
+   "src": "upper curtailment rate studied by Norris et al., Duke Nicholas Institute 2025 (0.25-1% of uptime)"
+  },
+  "flex_cost_usd_per_mwh": {
+   "v": 250.0,
+   "asm": "lost lease value of paused compute"
+  }
+ },
+ "community": {
+  "produce_kg_per_person": {
+   "v": 146,
+   "asm": "carried from Wonder Valley study"
+  },
+  "seafood_kg_per_person": {
+   "v": 46,
+   "asm": "carried from Wonder Valley study"
+  },
+  "greenhouse_yield_kg_m2": {
+   "v": 50,
+   "asm": "protected horticulture"
+  },
+  "greenhouse_heat_kwh_m2": {
+   "v": 300,
+   "asm": "Pacific Northwest climate, thermal screens"
+  },
+  "greenhouse_light_kwh_m2": {
+   "v": 20,
+   "asm": "winter supplemental only"
+  },
+  "ras_heat_kwh_per_kg": {
+   "v": 6.0,
+   "asm": "warm-water species mix"
+  },
+  "ras_elec_kwh_per_kg": {
+   "v": 9.59,
+   "src": "15-week Atlantic salmon RAS case used in Wonder Valley study"
+  },
+  "distilled_l_per_person_day": {
+   "v": 10.0,
+   "asm": "potable/beverage/lab-grade distillate service"
+  },
+  "med_heat_kwh_per_m3": {
+   "v": 60.0,
+   "asm": "low-temperature multi-effect distillation at ~70 C"
+  },
+  "drying_twh_th": {
+   "v": 0.4,
+   "asm": "hops, fruit, grain, timber kilns; 60% Aug-Oct"
+  },
+  "dhw_kwh_th_per_person": {
+   "v": 1000,
+   "asm": "free domestic hot water"
+  },
+  "dhw_network_loss": {
+   "v": 0.1,
+   "asm": ""
+  },
+  "persons_per_household": {
+   "v": 2.5,
+   "asm": ""
+  },
+  "cop_dhw": {
+   "v": 5.0,
+   "asm": "45->60 C lift"
+  },
+  "cop_distill": {
+   "v": 4.0,
+   "asm": "45->72 C lift"
+  },
+  "cop_drying": {
+   "v": 4.0,
+   "asm": "45->70 C lift"
+  },
+  "shared_ev_per_person": {
+   "v": 0.04,
+   "asm": "free shared community EVs (1 per 25 residents)"
+  },
+  "resident_ev_per_person": {
+   "v": 0.08,
+   "asm": "residents' own EVs on free charging"
+  },
+  "ev_mwh_per_vehicle": {
+   "v": 3.2,
+   "asm": "~11,000 mi at 0.29 kWh/mi incl. charging loss"
+  },
+  "gasoline_kgco2_per_gal": {
+   "v": 8.89,
+   "src": "US EPA"
+  },
+  "ice_mpg": {
+   "v": 25.0,
+   "asm": "displaced vehicle"
+  },
+  "ev_miles_per_mwh": {
+   "v": 3448,
+   "asm": "1/0.29 kWh per mile"
+  },
+  "subsidised_renewable_fuel_mgal": {
+   "v": 20.0,
+   "asm": "HVO/B100 sold to residents, farms and fleets below cost"
+  },
+  "fuel_subsidy_usd_per_gal": {
+   "v": 1.0,
+   "asm": ""
+  },
+  "digester_feed_t_per_person": {
+   "v": 0.15,
+   "asm": "food, fish and greenhouse residues"
+  },
+  "biogas_kwh_per_t_feed": {
+   "v": 600,
+   "asm": "methane energy per tonne wet feed"
+  },
+  "gasoline_usd_per_gal": {
+   "v": 3.5,
+   "asm": "avoided fuel purchase value of free EV miles"
+  }
+ },
+ "cannabis": {
+  "greenhouse_m2": {
+   "v": 100000,
+   "asm": "10 ha licensed greenhouse canopy across the network"
+  },
+  "yield_kg_m2_yr": {
+   "v": 1.2,
+   "asm": "dried flower, multiple harvests"
+  },
+  "elec_kwh_m2_yr": {
+   "v": 300,
+   "asm": "supplemental light, dehumidification, fans"
+  },
+  "heat_kwh_m2_yr": {
+   "v": 450,
+   "asm": "supplied from data-centre loop"
+  },
+  "inputs_kgco2e_per_kg": {
+   "v": 25,
+   "asm": "nutrients, media, packaging, transport; CO2 enrichment from digester biogenic CO2"
+  },
+  "indoor_us_low_kgco2e_per_kg": {
+   "v": 2283,
+   "src": "Summers, Sproul & Quinn, Nat. Sustain. 2021"
+  },
+  "indoor_us_high_kgco2e_per_kg": {
+   "v": 5184,
+   "src": "Summers, Sproul & Quinn, Nat. Sustain. 2021"
+  },
+  "mark_threshold_kgco2e_per_kg": {
+   "v": 300,
+   "asm": "Low Carbon Cannabis certification ceiling (cradle-to-gate)"
+  },
+  "wholesale_usd_per_kg": {
+   "v": 1200,
+   "asm": ""
+  }
+ },
+ "workforce": {
+  "facility_fte_per_gw": {
+   "v": 250,
+   "asm": "carried from Wonder Valley study"
+  },
+  "food_fte_per_1000_residents": {
+   "v": 1.428,
+   "asm": "1,125 FTE / 787,934 residents in Wonder Valley study"
+  },
+  "cannabis_fte_per_1000_m2": {
+   "v": 1.0,
+   "asm": ""
+  },
+  "ev_fleet_fte_per_150_vehicles": {
+   "v": 1.0,
+   "asm": ""
+  },
+  "heat_water_fte": {
+   "v": 180,
+   "asm": "district hot water, distillation, drying hubs, river loop"
+  },
+  "energy_fte_per_gw_renewable": {
+   "v": 40,
+   "asm": "wind/solar/battery/engine O&M"
+  },
+  "recovery_priority_share": {
+   "v": 0.3,
+   "asm": "share of hires filled by Free From Fentanyl participants"
+  },
+  "annual_turnover": {
+   "v": 0.15,
+   "asm": ""
+  },
+  "mean_loaded_wage_usd": {
+   "v": 78000,
+   "asm": ""
+  }
+ },
+ "recovery": {
+  "coach_ratio": {
+   "v": 25,
+   "asm": "participants per peer recovery coach"
+  },
+  "coach_cost_usd": {
+   "v": 75000,
+   "asm": "loaded"
+  },
+  "tests_per_year": {
+   "v": 24,
+   "asm": "random, observed; MOUD-aware panel"
+  },
+  "test_cost_usd": {
+   "v": 50,
+   "asm": ""
+  },
+  "treatment_gap_usd_per_participant": {
+   "v": 3000,
+   "asm": "co-pays, MOUD, counselling not covered by insurance"
+  },
+  "return_to_work_leave_weeks": {
+   "v": 4,
+   "asm": "paid leave to re-engage in treatment after a recurrence"
+  },
+  "recurrence_rate_per_year": {
+   "v": 0.25,
+   "asm": ""
+  },
+  "beds_per_participant": {
+   "v": 0.5,
+   "asm": "first-year participants needing housing"
+  },
+  "community_beds_per_1000_residents": {
+   "v": 0.5,
+   "asm": "beds open to non-employee residents in recovery"
+  },
+  "bed_cost_usd_month": {
+   "v": 1500,
+   "low": 1000,
+   "high": 2500,
+   "asm": "supervised (NARR Level III / WA Type S) all-in: lease, house manager, utilities"
+  },
+  "beds_per_house": {
+   "v": 10,
+   "asm": ""
+  },
+  "house_manager_per_house": {
+   "v": 1,
+   "asm": "included in bed cost"
+  }
+ },
+ "economics": {
+  "discount_rate": {
+   "v": 0.07,
+   "asm": ""
+  },
+  "colo_usd_per_kw_month": {
+   "v": 130,
+   "asm": "wholesale lease on IT kW"
+  },
+  "occupancy": {
+   "v": 0.9,
+   "asm": ""
+  },
+  "dc_capex_usd_per_mw": {
+   "v": 11000000.0,
+   "asm": "shell, power and cooling, excl. servers"
+  },
+  "dc_opex_share_of_capex": {
+   "v": 0.02,
+   "asm": ""
+  },
+  "wind_capex_usd_per_kw": {
+   "v": 1800,
+   "asm": ""
+  },
+  "pv_capex_usd_per_kw": {
+   "v": 1200,
+   "asm": ""
+  },
+  "battery_capex_usd_per_kwh": {
+   "v": 300,
+   "asm": ""
+  },
+  "engine_capex_usd_per_kw": {
+   "v": 900,
+   "asm": ""
+  },
+  "renewable_om_share": {
+   "v": 0.025,
+   "asm": ""
+  },
+  "life_years": {
+   "v": 25,
+   "asm": ""
+  },
+  "greenhouse_capex_usd_m2": {
+   "v": 250,
+   "asm": ""
+  },
+  "ras_capex_usd_per_kg_yr": {
+   "v": 15,
+   "asm": ""
+  },
+  "produce_cost_usd_kg": {
+   "v": 1.5,
+   "asm": "opex incl. labour"
+  },
+  "seafood_cost_usd_kg": {
+   "v": 7.0,
+   "asm": "opex incl. feed, labour"
+  },
+  "produce_value_usd_kg": {
+   "v": 3.0,
+   "asm": "retail-equivalent in-kind value"
+  },
+  "seafood_value_usd_kg": {
+   "v": 15.0,
+   "asm": ""
+  },
+  "dhw_connection_capex_usd": {
+   "v": 4000,
+   "asm": "per household"
+  },
+  "heat_value_usd_per_mwh": {
+   "v": 60,
+   "asm": "avoided household water-heating cost"
+  },
+  "ev_capex_usd": {
+   "v": 38000,
+   "asm": ""
+  },
+  "ev_life_years": {
+   "v": 8,
+   "asm": ""
+  },
+  "ev_om_usd_yr": {
+   "v": 2500,
+   "asm": "insurance and maintenance"
+  },
+  "med_capex_usd_per_m3_day": {
+   "v": 1500,
+   "asm": ""
+  },
+  "dryer_capex_usd_per_kw_th": {
+   "v": 350,
+   "asm": ""
+  },
+  "river_loop_capex_usd_per_mw_th": {
+   "v": 150000,
+   "asm": "intake/outfall, screens, heat exchangers"
+  },
+  "colo_usd_per_kw_month_high": {
+   "v": 180,
+   "asm": "AI-ready wholesale sensitivity"
+  },
+  "gas_ccgt_capex_usd_per_kw": {
+   "v": 2200,
+   "asm": "2026 CCGT overnight cost incl. turbine scarcity"
+  },
+  "gas_price_usd_per_mmbtu": {
+   "v": 3.5,
+   "asm": "delivered Rocky Mountain pipeline gas"
+  },
+  "gas_om_usd_per_mwh": {
+   "v": 6.0,
+   "asm": "fixed+variable O&M"
+  },
+  "gas_reserve_margin": {
+   "v": 1.15,
+   "asm": "nameplate / peak behind-the-meter load"
+  },
+  "import_usd_per_mwh": {
+   "v": 70.0,
+   "asm": "firm import energy"
+  },
+  "hvo_usd_per_l": {
+   "v": 1.6,
+   "asm": ""
+  },
+  "b100_usd_per_l": {
+   "v": 1.4,
+   "asm": ""
+  },
+  "market_produce_usd_kg": {
+   "v": 2.0,
+   "src": "author assumption (v1.5)"
+  },
+  "market_seafood_usd_kg": {
+   "v": 10.0,
+   "src": "author assumption (v1.5)"
+  },
+  "seaweed_farmer_price_usd_kg": {
+   "v": 3.0,
+   "src": "author assumption (v1.5)"
+  },
+  "seaweed_capex_usd_m2": {
+   "v": 120.0,
+   "src": "author assumption (v1.5)"
+  },
+  "seaweed_opex_usd_kg": {
+   "v": 2.5,
+   "src": "author assumption (v1.5)"
+  },
+  "industrial_heat_usd_per_mwh": {
+   "v": 20.0,
+   "src": "author assumption (v1.5)"
+  },
+  "space_heat_capex_usd_per_household": {
+   "v": 9000.0,
+   "src": "author assumption (v1.5)"
+  },
+  "displaced_fuel_usd_per_mwh_th": {
+   "v": 45.0,
+   "src": "author assumption (v1.5)"
+  },
+  "dhw_chloramine_opex_usd_per_household_yr": {
+   "v": 15.0,
+   "src": "author assumption (v1.5)"
+  },
+  "leak_detection_usd_per_digester_yr": {
+   "v": 60000.0,
+   "src": "author assumption (v1.5)"
+  },
+  "digesters": {
+   "v": 30,
+   "src": "author assumption (v1.5)"
+  },
+  "digester_capex_usd_per_cow": {
+   "v": 1500.0,
+   "src": "author assumption (v1.5)"
+  },
+  "biogas_upgrading_usd_per_mwh": {
+   "v": 25.0,
+   "src": "author assumption (v1.5)"
+  },
+  "hybrid_capex_usd": {
+   "v": 32000.0,
+   "src": "author assumption (v1.5)"
+  },
+  "hybrid_life_years": {
+   "v": 10,
+   "src": "author assumption (v1.5)"
+  },
+  "lumber_pulp_hx_capex_usd_per_kw_th": {
+   "v": 150.0,
+   "src": "author assumption (v1.5)"
+  }
+ },
+ "river": {
+  "criterion_c": {
+   "v": 20.0,
+   "src": "WA 1-DMax, Columbia mainstem salmonid use (EPA Region 10 TMDL App. A)"
+  },
+  "cumulative_allowance_c": {
+   "v": 0.3,
+   "src": "WAC 173-201A-200(1)(c)(i)"
+  },
+  "dga_share_of_cumulative": {
+   "v": 0.1,
+   "asm": "share of the 0.3 C allowance DGA could obtain under the TMDL"
+  },
+  "chronic_mixing_flow_share": {
+   "v": 0.25,
+   "src": "WAC 173-201A-400(7)(a)"
+  },
+  "rho_cp_mj_per_m3_k": {
+   "v": 4.18,
+   "src": "water"
+  },
+  "warm_allowance_enabled": {
+   "v": 0,
+   "src": "EPA disapproved WAC 173-201A-200(1)(c)(i) allowable human contribution (19 Nov 2021); central case allows no DGA warming at or above the criterion. Set 1 to test DGA obtaining a share of a 0.3 C allowance."
+  },
+  "diel_offset_columbia_c": {
+   "v": 0.5,
+   "asm": "daily max minus daily mean, Columbia mainstem; used ONLY until USGS daily-maximum files (dga_usgs_*_00010max.csv) are downloaded"
+  },
+  "diel_offset_yakima_c": {
+   "v": 1.5,
+   "asm": "daily max minus daily mean, Yakima River; same caveat"
+  },
+  "loop_delta_t_k": {
+   "v": 5.0,
+   "asm": "river-water temperature rise across DGA heat exchangers"
+  },
+  "pump_head_m": {
+   "v": 15.0,
+   "asm": "intake, screens, exchangers and outfall"
+  },
+  "pump_efficiency": {
+   "v": 0.75,
+   "asm": ""
+  },
+  "return_pipe_capex_usd_per_km": {
+   "v": 3000000.0,
+   "asm": "buried return main to the Columbia mainstem (Kelso, Woodland, Ridgefield)"
+  }
+ },
+ "shelter": {
+  "centers": {
+   "v": 1,
+   "asm": "one network animal shelter and adoption center"
+  },
+  "veterinarian_loaded_usd": {
+   "v": 160000,
+   "asm": "DVM salary + benefits"
+  },
+  "vet_assistant_loaded_usd": {
+   "v": 60000,
+   "asm": ""
+  },
+  "building_capex_usd": {
+   "v": 4000000.0,
+   "asm": "~8,000 sq ft shelter, clinic and adoption rooms at ~$500/sq ft; heated by the data-centre loop"
+  },
+  "life_years": {
+   "v": 30,
+   "asm": ""
+  },
+  "animals_per_year": {
+   "v": 1200,
+   "asm": "intake capacity"
+  },
+  "care_usd_per_animal": {
+   "v": 250,
+   "asm": "food, vaccines, spay/neuter supplies, microchip"
+  },
+  "operating_overhead_usd": {
+   "v": 150000,
+   "asm": "insurance, electricity, cleaning, software; heat and hot water free"
+  },
+  "volunteer_share_of_participants": {
+   "v": 0.5,
+   "asm": "participants who choose to volunteer"
+  },
+  "volunteer_hours_per_week": {
+   "v": 2,
+   "asm": ""
+  }
+ },
+ "decomposition": {
+  "boiler_efficiency": {
+   "v": 0.9,
+   "asm": "counterfactual gas/propane boilers and kilns for the cascade's heat services"
+  },
+  "central_hp_cop": {
+   "v": 3.0,
+   "asm": "seasonal COP of electric heat pumps serving the same community heat services from ambient sources (referee's illustrative value); sensitivity 2.5-3.5"
+  }
+ },
+ "fuels": {
+  "us_rd_capacity_mgal_2026": {
+   "v": 4970,
+   "src": "EIA via OPIS: U.S. renewable diesel and other biofuels capacity 4.97 billion gal/yr on 1 Jan 2026"
+  },
+  "padd5_rd_capacity_mgal_2026": {
+   "v": 1827,
+   "src": "EIA via OPIS: PADD 5 renewable diesel capacity 1.827 billion gal/yr on 1 Jan 2026"
+  },
+  "hvo_ci_tallow": {
+   "v": 18.96,
+   "src": "Platts reference CI, RD from tallow (CARB basis), Jan 2026"
+  },
+  "hvo_ci_soy": {
+   "v": 52.8,
+   "src": "Platts reference CI, RD from soybean oil incl. CARB land-use change, Jan 2026"
+  },
+  "hvo_ci_ca_average": {
+   "v": 36.0,
+   "src": "California LCFS average renewable diesel CI (~36 g/MJ, 2021 quarterly data)"
+  },
+  "storage_days": {
+   "v": 30,
+   "asm": "on-site HVO storage sized for the worst 30-day draw"
+  }
+ },
+ "thermal": {
+  "_note": "v1.5 heat-use design: every sink is supplied directly from the ~60 C server loop (no heat pumps); sinks sized by daily linear programme (dga_thermal.py) to maximise heat delivered subject to market/resource caps",
+  "days_per_year": {
+   "v": 365,
+   "src": "daily resolution for the heat LP"
+  },
+  "ptes_enabled": {
+   "v": 1,
+   "src": "seasonal pit thermal energy storage on/off"
+  },
+  "ptes_kwh_per_m3": {
+   "v": 34.8,
+   "src": "water 60->30 C, 4.18 MJ/m3K x 30 K"
+  },
+  "ptes_eur_per_m3": {
+   "v": 30.0,
+   "src": "Danish benchmark ~30 EUR/m3 for >=100,000 m3 pits (IEA SHC/PlanEnergi)"
+  },
+  "usd_per_eur": {
+   "v": 1.1,
+   "src": "exchange rate"
+  },
+  "ptes_life_years": {
+   "v": 30,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "ptes_annual_loss_fraction": {
+   "v": 0.1,
+   "src": "Dronninglund pit storage efficiency >90%"
+  },
+  "ptes_charge_efficiency": {
+   "v": 0.98,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "elastic_min_annual_service": {
+   "v": 0.95,
+   "src": "a sized elastic sink must receive >=95% of its annual demand (not oversized)"
+  },
+  "dhw_kwh_th_per_person": {
+   "v": 1000,
+   "src": "free hot water at the tap"
+  },
+  "network_loss": {
+   "v": 0.1,
+   "src": "insulated low-temperature network"
+  },
+  "space_heat_mwh_per_household": {
+   "v": 7.0,
+   "src": "author assumption (v1.5; replace with site data); WA residential space heat"
+  },
+  "space_heat_connection_rate": {
+   "v": 0.6,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "nonresidential_space_heat_ratio": {
+   "v": 0.6,
+   "src": "commercial/institutional space heat relative to connected residential"
+  },
+  "greenhouse_heat_kwh_m2": {
+   "v": 380.0,
+   "src": "heated vegetable greenhouse, NW Europe-like climate (~35-40 m3 gas/m2)"
+  },
+  "market_greenhouse_cap_t": {
+   "v": 160000,
+   "src": "half of greenhouse-suitable vegetables (25 kg/person) for 12.9 M other WA/OR/ID residents"
+  },
+  "ras_heat_kwh_per_kg": {
+   "v": 6.0,
+   "src": "marine RAS at 12-15 C"
+  },
+  "market_seafood_cap_t": {
+   "v": 27000,
+   "src": "30% of 7 kg/person seafood for 12.9 M other WA/OR/ID residents"
+  },
+  "ras_n_kg_per_t_fish": {
+   "v": 45.0,
+   "src": "dissolved+particulate N released per t fish produced"
+  },
+  "seaweed_n_fraction_dw": {
+   "v": 0.04,
+   "src": "Asparagopsis tissue N (dry weight)"
+  },
+  "seaweed_productivity_g_dw_m2_day": {
+   "v": 8.0,
+   "src": "author assumption (v1.5; replace with site data); heated land-based tanks"
+  },
+  "seaweed_raceway_heat_kwh_m2_yr": {
+   "v": 400.0,
+   "src": "author assumption (v1.5; replace with site data); enclosed raceways held at ~22 C"
+  },
+  "seaweed_moisture_fraction": {
+   "v": 0.88,
+   "src": "fresh Asparagopsis water content"
+  },
+  "dryer_kwh_th_per_t_water": {
+   "v": 1100.0,
+   "src": "low-temperature belt/kiln dryer at 55 C"
+  },
+  "seaweed_elec_kwh_per_kg_dw": {
+   "v": 1.5,
+   "src": "pumping/aeration/lighting"
+  },
+  "confined_cattle_wa": {
+   "v": 500000,
+   "src": "WA dairy + feedlot head (WA all cattle 1.12 M on 1 Jan 2025, USDA NASS)"
+  },
+  "confined_cattle_or_id": {
+   "v": 1200000,
+   "src": "author assumption (v1.5; replace with site data); OR + ID dairy + feedlot head"
+  },
+  "seaweed_adoption": {
+   "v": 0.5,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "cattle_dmi_kg_day": {
+   "v": 18.0,
+   "src": "dairy/feedlot dry-matter intake"
+  },
+  "seaweed_dose_fraction_of_intake": {
+   "v": 0.0025,
+   "src": "0.25% of organic-matter intake (Roque et al. 2021 'Low')"
+  },
+  "enteric_ch4_kg_head_yr": {
+   "v": 110.0,
+   "src": "confined dairy/feedlot average"
+  },
+  "enteric_reduction": {
+   "v": 0.35,
+   "src": "central; Roque et al. 2021 measured 45% (0.25%) and 68% (0.5%) over 147 d in steers; dairy lower, DMI and residue concerns"
+  },
+  "enteric_reduction_low": {
+   "v": 0.2,
+   "src": "sensitivity"
+  },
+  "enteric_reduction_high": {
+   "v": 0.6,
+   "src": "sensitivity"
+  },
+  "farm_drying_twh": {
+   "v": 0.41,
+   "src": "author assumption (v1.5; replace with site data); hops 0.18, forage dehydration 0.15, fruit/veg 0.05, grain 0.03 (Yakima Basin 70%, Tri-Cities 30%)"
+  },
+  "farm_drying_discount": {
+   "v": 0.5,
+   "src": "farmers pay half the displaced-fuel price"
+  },
+  "lumber_kiln_twh": {
+   "v": 0.3,
+   "src": "author assumption (v1.5; replace with site data); Cowlitz mills, low-temperature schedules"
+  },
+  "food_processing_twh": {
+   "v": 1.0,
+   "src": "author assumption (v1.5; replace with site data); potato, dairy, fruit and wine process-water preheat (Tri-Cities 60%, Yakima Basin 40%)"
+  },
+  "pulp_preheat_twh": {
+   "v": 0.8,
+   "src": "author assumption (v1.5; replace with site data); Longview 70% / Camas 30% mill process-water preheat"
+  },
+  "dairy_cows_in_catchment": {
+   "v": 75000,
+   "src": "author assumption (v1.5; replace with site data); Lower Yakima Valley manure to digesters"
+  },
+  "manure_ch4_kg_cow_yr": {
+   "v": 70.0,
+   "src": "author assumption (v1.5; replace with site data); liquid storage, dry temperate"
+  },
+  "digester_capture": {
+   "v": 0.8,
+   "src": "~80% reduction measured at a California covered-lagoon digester (UC Riverside 2025)"
+  },
+  "digester_leak_fraction": {
+   "v": 0.01,
+   "src": "residual leakage with continuous optical-gas-imaging and fence-line leak detection"
+  },
+  "biogas_mwh_ch4_per_cow_yr": {
+   "v": 3.3,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "digester_heat_share_of_biogas": {
+   "v": 0.3,
+   "src": "mesophilic digester heating, supplied from the loop"
+  },
+  "membrane_distillation_kwh_m3": {
+   "v": 150.0,
+   "src": "membrane distillation at 55-60 C, no heat pumps"
+  },
+  "fan_kwh_per_kwh_th": {
+   "v": 0.02,
+   "src": "dry coolers at 60 C supply reject year-round in Washington"
+  },
+  "cap_multiplier": {
+   "v": 1.0,
+   "src": "sensitivity on all market caps"
+  }
+ },
+ "community_carbon": {
+  "_note": "v1.5 community ledger: counterfactual minus DGA emissions for each free or discounted service",
+  "dhw_gas_share": {
+   "v": 0.5,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "dhw_gas_efficiency": {
+   "v": 0.65,
+   "src": "tank water heater"
+  },
+  "space_gas_share": {
+   "v": 0.5,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "space_gas_efficiency": {
+   "v": 0.85,
+   "src": "furnace"
+  },
+  "space_electric_cop": {
+   "v": 1.5,
+   "src": "mix of resistance and heat pumps"
+  },
+  "counterfactual_grid_kg_per_kwh": {
+   "v": 0.25,
+   "src": "marginal regional grid"
+  },
+  "produce_counterfactual_kg_per_kg": {
+   "v": 0.9,
+   "src": "author assumption (v1.5; replace with site data); imported field + gas-heated greenhouse mix"
+  },
+  "produce_dga_embodied_kg_per_kg": {
+   "v": 0.15,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "seafood_counterfactual_kg_per_kg": {
+   "v": 6.0,
+   "src": "author assumption (v1.5; replace with site data); U.S. seafood supply mix incl. imports"
+  },
+  "seafood_dga_feed_kg_per_kg": {
+   "v": 1.8,
+   "src": "feed-dominated footprint"
+  },
+  "drying_gas_efficiency": {
+   "v": 0.7,
+   "src": "propane/gas kilns"
+  },
+  "lumber_fossil_share": {
+   "v": 0.4,
+   "src": "rest of kiln heat is mill biomass"
+  },
+  "pulp_fossil_share": {
+   "v": 0.3,
+   "src": "rest is black liquor/biomass"
+  },
+  "food_processing_boiler_efficiency": {
+   "v": 0.8,
+   "src": "gas steam/hot-water boilers"
+  },
+  "gasoline_wtw_factor": {
+   "v": 1.25,
+   "src": "well-to-wheel / tailpipe"
+  },
+  "fossil_diesel_gco2e_per_mj": {
+   "v": 95.0,
+   "src": "fossil diesel/gasoline WTW"
+  },
+  "free_hybrid_per_person": {
+   "v": 0.03,
+   "src": "free hybrids for residents who cannot use an EV"
+  },
+  "hybrid_gal_per_year": {
+   "v": 250.0,
+   "src": "author assumption (v1.5; replace with site data)"
+  },
+  "free_biogas_to_residents": {
+   "v": 1,
+   "src": "manure biomethane delivered free on the existing gas network"
+  }
+ },
+ "water": {
+  "_note": "v1.5 IT water consumption (operational, on-site + generation)",
+  "dga_loop_makeup_m3_per_mwh": {
+   "v": 0.0005,
+   "src": "sealed closed loop; glycol top-up only"
+  },
+  "pv_gal_per_mwh": {
+   "v": 1.0,
+   "src": "PV panel cleaning (Macknick et al. 2012 median ~1 gal/MWh)"
+  },
+  "river_forced_evap_fraction": {
+   "v": 0.5,
+   "src": "share of heat rejected to a river that leaves as latent heat"
+  },
+  "latent_mj_per_kg": {
+   "v": 2.45,
+   "src": "evaporation at ~20 C"
+  },
+  "stratos_gal_per_mwh_claim": {
+   "v": 2.0,
+   "src": "developer claim, KSL 2025: 'about two gallons per megawatt-hour'; closed recycle loop 90% recovery"
+  },
+  "ngcc_tower_gal_per_mwh": {
+   "v": 198.0,
+   "src": "Macknick et al. 2012 median NGCC with cooling tower (sensitivity)"
+  },
+  "gal_per_m3": {
+   "v": 264.172,
+   "src": "unit"
+  },
+  "river_rejection_central": {
+   "v": 0,
+   "src": "0 = residual heat to dry coolers (no evaporation); 1 = river return loop first (v1.4 design)"
+  },
+  "_v16_note": "v1.6 separates (a) freshwater drawn from supply (closed-basin/groundwater/potable) from (b) river water evaporated in-stream by rejected heat (no withdrawal; Columbia flows to the Pacific)"
+ },
+ "rejection": {
+  "_note": "v1.6: rejection of heat the uses cannot take; dryers run empty, closed in-river liquid-to-liquid exchangers (no withdrawal), dry coolers",
+  "central_order": {
+   "v": [
+    "dryers",
+    "river",
+    "drycooler"
+   ],
+   "src": "user design: empty dryers first, in-river exchangers within WAC limits, dry coolers last"
+  },
+  "dryer_oversize": {
+   "v": 1.0,
+   "src": "dryers sized for their drying duty only (1.0); sensitivity 'oversized'"
+  },
+  "dryer_fan_kwh_per_kwh": {
+   "v": 0.025,
+   "src": "air heated ~35 K across the dryer, ~600 Pa, fan efficiency 0.6"
+  },
+  "river_hx_pump_kwh_per_kwh": {
+   "v": 0.005,
+   "src": "closed-loop circulation only; no river water is pumped"
+  },
+  "river_hx_u_w_m2k": {
+   "v": 500.0,
+   "src": "submerged plate/tube bundle in flowing water, fouled"
+  },
+  "river_hx_lmtd_k": {
+   "v": 12.0,
+   "src": "loop return ~30 C to river 5-18 C"
+  },
+  "river_hx_capex_usd_per_m2": {
+   "v": 400.0,
+   "src": "author assumption (v1.6)"
+  },
+  "dry_cooler_capex_usd_per_kw_th": {
+   "v": 120.0,
+   "src": "author assumption (v1.6)"
+  },
+  "wind_ms": {
+   "v": 3.0,
+   "src": "wind over the river surface"
+  },
+  "psychrometric_mb_per_k": {
+   "v": 0.66,
+   "src": "Bowen conduction coefficient"
+  },
+  "segments": {
+   "v": {
+    "Lower Columbia": {
+     "nodes": [
+      "Kelso",
+      "Longview",
+      "Kalama",
+      "Woodland",
+      "Ridgefield"
+     ],
+     "travel_days_to_ocean": 2.0,
+     "depth_m": 8.0,
+     "water_offset_c": 1.0
+    },
+    "Columbia at Vancouver": {
+     "nodes": [
+      "Vancouver",
+      "Camas",
+      "Washougal"
+     ],
+     "travel_days_to_ocean": 3.0,
+     "depth_m": 8.0,
+     "water_offset_c": 1.0
+    },
+    "Columbia Gorge": {
+     "nodes": [
+      "North Bonneville",
+      "Stevenson",
+      "White Salmon",
+      "Bingen"
+     ],
+     "travel_days_to_ocean": 4.5,
+     "depth_m": 10.0,
+     "water_offset_c": 1.0
+    },
+    "Columbia Tri-Cities": {
+     "nodes": [
+      "Richland",
+      "Kennewick",
+      "Pasco"
+     ],
+     "travel_days_to_ocean": 12.0,
+     "depth_m": 10.0,
+     "water_offset_c": 1.0
+    },
+    "Yakima River": {
+     "nodes": [
+      "Yakima",
+      "Sunnyside",
+      "Prosser"
+     ],
+     "travel_days_to_ocean": 15.0,
+     "depth_m": 1.5,
+     "water_offset_c": 0.0
+    }
+   },
+   "src": "author assumption (v1.6); travel times through the lower-Columbia reservoirs and estuary, to be replaced with USACE/BPA travel-time data"
+  }
+ },
+ "network": {
+  "_note": "v1.6 dedicated-fibre backbone + Spectrum-XGS scale-across training simulation (dga_network.py)",
+  "route_slack": {
+   "v": 1.1,
+   "src": "cable slack/loops over corridor polyline"
+  },
+  "us_per_km": {
+   "v": 4.9,
+   "src": "light in standard single-mode fibre (n~1.47)"
+  },
+  "switch_us_per_hop": {
+   "v": 5.0,
+   "src": "author assumption (v1.6)"
+  },
+  "amplifier_spacing_km": {
+   "v": 80.0,
+   "src": "inline optical amplifier huts"
+  },
+  "fibre_pairs_per_route": {
+   "v": 8,
+   "src": "author assumption (v1.6); lit pairs in a dedicated 96-fibre cable"
+  },
+  "wavelengths_per_pair": {
+   "v": 64,
+   "src": "C-band DWDM"
+  },
+  "gbps_per_wavelength": {
+   "v": 800,
+   "src": "800G coherent optics"
+  },
+  "it_kw_per_gpu": {
+   "v": 1.9,
+   "src": "author assumption (v1.6); rack-scale Blackwell-class system incl. networking/storage share"
+  },
+  "gpu_peak_pflops": {
+   "v": 5.0,
+   "src": "author assumption (v1.6); FP8 dense, Blackwell-Ultra class"
+  },
+  "mfu": {
+   "v": 0.35,
+   "src": "author assumption (v1.6)"
+  },
+  "grad_bytes_per_param": {
+   "v": 2,
+   "src": "BF16 gradients"
+  },
+  "diloco_compression": {
+   "v": 0.5,
+   "src": "FP8 outer pseudo-gradients"
+  },
+  "local_tokens_per_gpu": {
+   "v": 1000,
+   "src": "per-GPU tokens per inner step for DiLoCo workers (~16M-token batch per 16k-GPU worker)"
+  },
+  "xgs_efficiency": {
+   "v": 0.9,
+   "src": "author assumption (v1.6); effective share of line rate across sites"
+  },
+  "xgs_ncc_speedup_claim": {
+   "v": 1.9,
+   "src": "NVIDIA: 1.9x higher NCCL multi-site performance vs off-the-shelf Ethernet (vendor claim)"
+  },
+  "nccl_step_overhead_s": {
+   "v": 2e-05,
+   "src": "author assumption (v1.6)"
+  },
+  "overlap_fraction_sync": {
+   "v": 0.5,
+   "src": "gradient all-reduce overlapped with backward pass"
+  },
+  "overlap_fraction_diloco": {
+   "v": 1.0,
+   "src": "streaming outer sync overlapped with the next inner steps"
+  },
+  "models": {
+   "v": {
+    "405B dense (Llama-3.1-405B scale, 3.8e25 FLOP)": {
+     "total_params": 405000000000.0,
+     "active_params": 405000000000.0,
+     "global_batch_tokens": 16000000.0,
+     "critical_batch_tokens": 32000000.0,
+     "train_flop": 3.8e+25
+    },
+    "2T-parameter MoE, 200B active (1e27 FLOP, illustrative frontier)": {
+     "total_params": 2000000000000.0,
+     "active_params": 200000000000.0,
+     "global_batch_tokens": 64000000.0,
+     "critical_batch_tokens": 128000000.0,
+     "train_flop": 1e+27
+    }
+   },
+   "src": "illustrative reference runs"
+  },
+  "diloco_worker_gpus": {
+   "v": 16384,
+   "src": "one DiLoCo worker ~ a 16k-GPU island with a ~16M-token batch"
+  }
+ }
+}

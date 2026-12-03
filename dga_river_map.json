@@ -1,0 +1,18 @@
+{
+ "_about": "v1.4 river segments in GEOGRAPHICAL DISCHARGE ORDER. Each segment lists candidate USGS gauges (first with data wins) for daily flow (00060) and daily-maximum temperature (00010, statistic 00001; daily mean + diel offset only if no daily-maximum file exists). criterion_c and increment follow WAC 173-201A-602 Table 602: Columbia Reach 1 (mouth to WA-OR border) 20.0 C 1-DMax; Columbia Reach 2 (border to Priest Rapids) 20.0 C with t = 34/(T+9); Yakima mainstem 21.0 C with t = 34/(T+9). DGA heat discharged upstream is carried downstream fully mixed with no atmospheric loss (conservative). Yakima heat enters the Columbia at the Tri-Cities. Kelso, Woodland and Ridgefield discharge to the Columbia mainstem through return pipes.",
+ "segments": [
+  {"name": "Yakima upper", "system": "Yakima", "nodes": ["Yakima"], "flow": ["12484500"], "temp": ["12500450", "12484500", "12507573"],
+   "criterion_c": 21.0, "increment": "34/(T+9)", "rule": "WAC 173-201A-602 Table 602, WRIA 39 note 1"},
+  {"name": "Yakima lower", "system": "Yakima", "nodes": ["Sunnyside", "Prosser"], "flow": ["12508990", "12510500"], "temp": ["12507573", "12510500", "12500450"],
+   "criterion_c": 21.0, "increment": "34/(T+9)", "rule": "WAC 173-201A-602 Table 602, WRIA 37 note 1", "outflow_to": "Columbia Tri-Cities"},
+  {"name": "Columbia Tri-Cities", "system": "Columbia", "nodes": ["Richland", "Kennewick", "Pasco"], "flow": ["12472800"], "temp": ["12514400", "12472800", "14105700"],
+   "criterion_c": 20.0, "increment": "34/(T+9)", "rule": "WAC 173-201A-602 Table 602, Columbia Reach 2 note 2"},
+  {"name": "Columbia Gorge (above Bonneville)", "system": "Columbia", "nodes": ["Bingen", "White Salmon", "Stevenson"], "flow": ["14105700"], "temp": ["14105700"],
+   "criterion_c": 20.0, "increment": "28/(T+7)", "rule": "WAC 173-201A-602 Table 602, Columbia Reach 1 note 1; increment per WAC 173-201A-200(1)(c)"},
+  {"name": "Columbia below Bonneville", "system": "Columbia", "nodes": ["North Bonneville", "Washougal", "Camas", "Vancouver"], "flow": ["14128870", "14105700"],
+   "temp": ["14128870", "453439122223900", "14105700"], "criterion_c": 20.0, "increment": "28/(T+7)", "rule": "Columbia Reach 1"},
+  {"name": "Columbia lower (below Willamette)", "system": "Columbia", "nodes": ["Ridgefield", "Woodland", "Kalama", "Kelso", "Longview"],
+   "flow": ["14246900", "14144700", "14105700"], "temp": ["14246900", "14144700", "453439122223900", "14105700"],
+   "criterion_c": 20.0, "increment": "28/(T+7)", "rule": "Columbia Reach 1"}
+ ]
+}

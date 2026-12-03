@@ -1,0 +1,4241 @@
+{
+ "started_utc": "2026-11-21T19:34:08+00:00",
+ "requests": [
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Hills / Goldendale 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Horse Heaven Hills 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Rattlesnake Hills 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kittitas Valley 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Lower Columbia ridge 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Columbia Gorge west 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kelso 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Longview 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Woodland 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kalama 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Ridgefield 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Vancouver 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Camas 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Washougal 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "North Bonneville 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Stevenson 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "White Salmon 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Bingen 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Yakima 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Sunnyside 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Prosser 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Richland 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Kennewick 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2010",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2011",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2012",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2013",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2014",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2015",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2016",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2017",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2018",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2019",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2020",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2021",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2022",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2023",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2024",
+   "status": 200,
+   "rows": 8784,
+   "note": ""
+  },
+  {
+   "kind": "era5",
+   "url": "Pasco 2025",
+   "status": 200,
+   "rows": 8760,
+   "note": ""
+  },
+  {
+   "kind": "bpa",
+   "url": "https://transmission.bpa.gov/Business/Operations/Wind/",
+   "status": 200,
+   "rows": 0,
+   "note": "spreadsheet links found on index"
+  },
+  {
+   "kind": "bpa",
+   "url": "2010",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2011",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2012",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2013",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2014",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2015",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2016",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2017",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2018",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2019",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2020",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2021",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2022",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2023",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2024",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "bpa",
+   "url": "2025",
+   "status": "no-link",
+   "rows": null,
+   "note": "no spreadsheet link with this year on the index page"
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Kelso",
+   "status": 200,
+   "rows": 6,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Longview",
+   "status": 200,
+   "rows": 5,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Woodland",
+   "status": 200,
+   "rows": 6,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Kalama",
+   "status": 200,
+   "rows": 5,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Ridgefield",
+   "status": 200,
+   "rows": 6,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Vancouver",
+   "status": 200,
+   "rows": 7,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Camas",
+   "status": 200,
+   "rows": 4,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Washougal",
+   "status": 200,
+   "rows": 6,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "North Bonneville",
+   "status": 200,
+   "rows": 5,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Stevenson",
+   "status": 200,
+   "rows": 5,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "White Salmon",
+   "status": 200,
+   "rows": 2,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Bingen",
+   "status": 200,
+   "rows": 3,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Yakima",
+   "status": 200,
+   "rows": 10,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Sunnyside",
+   "status": 200,
+   "rows": 10,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Prosser",
+   "status": 200,
+   "rows": 8,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Richland",
+   "status": 200,
+   "rows": 8,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Kennewick",
+   "status": 200,
+   "rows": 12,
+   "note": ""
+  },
+  {
+   "kind": "usgs-site",
+   "url": "Pasco",
+   "status": 200,
+   "rows": 11,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14220500 00060",
+   "status": 200,
+   "rows": 5844,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14238800 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14238800 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14243000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14243000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14246900 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14246900 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14105700 00010",
+   "status": 200,
+   "rows": 5825,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14238800 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14238800 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14238800 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14238800 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14243000 00060",
+   "status": 200,
+   "rows": 5844,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14243000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14243000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14246900 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14246900 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14144700 00060",
+   "status": 200,
+   "rows": 3544,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14211820 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14211820 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14243000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14243000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14246900 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14246900 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14211820 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14211820 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14245295 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14211820 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14211820 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14219500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14219500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14220500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222880 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453439122223900 00010",
+   "status": 200,
+   "rows": 2111,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14128910 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14128910 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14128910 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14128910 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14144700 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14222500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14128910 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14128910 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14128910 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14128910 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453604122060000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453604122060000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453604122060000 00010",
+   "status": 200,
+   "rows": 469,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453630122021400 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453630122021400 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453845121562000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453845121562000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453845121564001 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453845121564001 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14105700 00060",
+   "status": 200,
+   "rows": 5844,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14128910 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14128910 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14128910 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14128910 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453604122060000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453604122060000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453630122021400 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453630122021400 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453845121562000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453845121562000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "453845121564001 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "453845121564001 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12484500 00060",
+   "status": 200,
+   "rows": 5844,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12484500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12484500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12487000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12487000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12498690 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12498690 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12498986 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12498986 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12499000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12499000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12500450 00010",
+   "status": 200,
+   "rows": 472,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12472800 00060",
+   "status": 200,
+   "rows": 5844,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12472800 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12472800 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12505330 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12505330 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12507573 00010",
+   "status": 200,
+   "rows": 478,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12507573 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12507573 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12508990 00060",
+   "status": 200,
+   "rows": 5838,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12473510 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12473510 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12473510 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12473510 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12510500 00060",
+   "status": 200,
+   "rows": 5843,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12510500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12510500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12511016 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12511016 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12512000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12512000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12514000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12514000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12514400 00010",
+   "status": 200,
+   "rows": 2255,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12473510 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12473510 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12473510 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12473510 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12510500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12510500 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12511016 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12511016 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12512000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12512000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12514000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12514000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12473510 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12473510 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12473510 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12473510 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12511016 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12511016 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12511016 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12511016 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12512000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12512000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12512000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12512000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12514000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12514000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12514000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12514000 00010",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "12514400 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "12514400 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "13353000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "13353000 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "13353010 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "13353010 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  },
+  {
+   "kind": "usgs-dv",
+   "url": "14019200 00060",
+   "status": 200,
+   "rows": 0,
+   "note": "legacy service empty; trying OGC API"
+  },
+  {
+   "kind": "usgs-ogc",
+   "url": "14019200 00060",
+   "status": 200,
+   "rows": 0,
+   "note": ""
+  }
+ ],
+ "finished_utc": "2026-11-21T20:16:57+00:00"
+}
