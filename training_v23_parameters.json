@@ -1,0 +1,98 @@
+{
+ "_about": "v2.3 orbital training screen and training-campaign footprints (training_v23.py). Memory, GPU and overlap assumptions are shared with dga_parameters.json (network block).",
+ "aspect_ratio_d_over_layers": {
+  "v": 128,
+  "src": "author assumption for estimating model width: active params ~ 12 L d^2 with d/L = 128 (GPT-3 175B: d = 12,288)"
+ },
+ "activation_bytes": {
+  "v": 2,
+  "src": "BF16 activations"
+ },
+ "isl_link_tbps": {
+  "v": [
+   0.2,
+   1.0,
+   10.0
+  ],
+  "src": "0.2 = Starlink today (3 optical links per satellite at up to 200 Gb/s, starlink.com/technology); 1 and 10 Tb/s are sensitivities (10 Tb/s: reported intra-cluster links for 10-satellite Starmind formations, secondhand report, not a filing)"
+ },
+ "isl_links_per_satellite": {
+  "v": 3,
+  "src": "Starlink: 3 optical inter-satellite links per satellite"
+ },
+ "topology_note": {
+  "v": "Mesh bisection ~ (links per satellite / 2) x sqrt(N) links (2-D torus with 4 links: 2 sqrt(N)). An upper bound: ignores routing contention, user traffic and links lost at high latitude.",
+  "src": "torus bisection width scaled by link count"
+ },
+ "orbital_cut_sensitivity_tbps": {
+  "v": [
+   1,
+   10,
+   100,
+   200,
+   500,
+   1000
+  ],
+  "src": "sensitivity on effective aggregate cut bandwidth, including the 200-1,000 Tb/s upper range requested at review"
+ },
+ "isl_hop_ms": {
+  "v": 1.0,
+  "src": "author assumption: one-way inter-satellite hop latency (~300 km spacing)"
+ },
+ "satellite_worker_rtt_ms": {
+  "v": 4.0,
+  "src": "v1.9 orbital_parameters.json training block"
+ },
+ "pipeline_overlap_fraction": {
+  "v": 0.5,
+  "src": "author assumption: inter-stage activation transfers overlapped with compute"
+ },
+ "single_campus_efficiency": {
+  "v": 1.0,
+  "src": "ideal single campus (Stratos-type) holding the whole fleet; an upper bound on single-site performance"
+ },
+ "infeasible_days": {
+  "v": 3650,
+  "src": "durations above 10 years are reported as 'capacity unsuitable', not as completion dates: the hardware would be replaced several times over"
+ },
+ "schedule_fraction": {
+  "v": 0.85,
+  "src": "orbital_parameters.json: annual inventories in lifecycle_results.json assume 85% scheduled operation; a training campaign runs the dedicated fleet full time"
+ },
+ "dga_supply_water_m3_y": {
+  "v": 42229,
+  "src": "fallback only; v2.5 footprints() reads it_water.dga_supply_freshwater_m3 from dga_results.json"
+ },
+ "dga_instream_evaporation_m3_y": {
+  "v": 1475000,
+  "src": "fallback only; v2.5 footprints() reads it_water.dga_river_evap_m3 from dga_results.json"
+ },
+ "stratos_water_m3_y": {
+  "v": 168835,
+  "src": "manuscript v2.0: from the gas developer's stated water-intensity claim (not a full inventory)"
+ },
+ "headline_link_tbps": {
+  "v": 0.2,
+  "src": "central orbital case"
+ },
+ "incremental_energy_upper_bound_kg_per_mwh": {
+  "v": 350.05,
+  "src": "upper-bound sensitivity: energy above the 85%-scheduled annual inventory supplied at the model's matched-gas intensity (CCGT 57%, 1% CH4; dga_results.json matched_gas)"
+ },
+ "dga_energy_usd_per_mwh": {
+  "v": 147.20408031705648,
+  "src": "dga_results.json economics: levelized DGA energy cost"
+ },
+ "gas_energy_usd_per_mwh": {
+  "v": 54.21236913648844,
+  "src": "dga_results.json economics: gas fuel cost"
+ },
+ "dga_delivered_heat_twh_y": {
+  "v": 9.9323107814,
+  "src": "dga_results.json dga_annual heat_from_loop_twh; hourly cascade serves 100% of every heat use (heat_cascade_hourly service_fraction). Demand-limited: extra compute does not create extra heat demand"
+ },
+ "orbital_water_note": {
+  "v": "zero onboard operational water; manufacturing, propellant production and ground-segment freshwater are not inventoried",
+  "src": "v2.3"
+ }
+}

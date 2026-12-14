@@ -1,0 +1,111 @@
+{
+ "_about": "v2.2 latency and content-delivery screen (latency_v22.py). Propagation floors plus common, equal overheads; not measured service performance.",
+ "stratos_lat_lon": {
+  "v": [
+   41.51,
+   -112.02
+  ],
+  "src": "screening coordinate in Box Elder County, Utah (county seat); the exact Stratos site is not used"
+ },
+ "users": {
+  "v": {
+   "Seattle, WA": [
+    47.606,
+    -122.332
+   ],
+   "Portland, OR": [
+    45.515,
+    -122.679
+   ],
+   "Spokane, WA": [
+    47.659,
+    -117.426
+   ],
+   "Salt Lake City, UT": [
+    40.761,
+    -111.891
+   ],
+   "Los Angeles, CA": [
+    34.052,
+    -118.244
+   ],
+   "Chicago, IL": [
+    41.878,
+    -87.63
+   ],
+   "New York, NY": [
+    40.713,
+    -74.006
+   ]
+  },
+  "src": "city-centre coordinates"
+ },
+ "route_factor": {
+  "v": 1.5,
+  "src": "author assumption: terrestrial fibre route length / great-circle distance"
+ },
+ "smf_us_per_km": {
+  "v": 4.9,
+  "src": "solid-core single-mode fibre (n ~1.47)"
+ },
+ "hcf_us_per_km": {
+  "v": 3.333,
+  "src": "hollow-core fibre: ~47% faster propagation than single-mode fibre (Microsoft Azure DNANF)"
+ },
+ "hcf_reach_km": {
+  "v": 400,
+  "src": "author assumption: DGA builds hollow-core links within this route distance of its nodes (its own backbone and regional access); beyond it, traffic rides public single-mode fibre"
+ },
+ "orbit_altitude_km": {
+  "v": 550,
+  "src": "central orbital altitude used in the v1.9 latency screen (500-1,002 km range)"
+ },
+ "slant_factor": {
+  "v": 1.4,
+  "src": "author assumption: mean slant range / altitude for user-terminal links above ~40 degrees elevation"
+ },
+ "orbital_isl_round_trip_km": {
+  "v": 1000,
+  "src": "v1.9 screen: optical path to a compute satellite not directly overhead (0-5,000 km range)"
+ },
+ "c_km_per_ms": {
+  "v": 299.792458,
+  "src": "speed of light in vacuum"
+ },
+ "common_overhead_ms": {
+  "v": 5.0,
+  "src": "author assumption: access network, switching and queueing per request, applied equally to all architectures"
+ },
+ "prompt_tokens": {
+  "v": 2000,
+  "src": "illustrative chat prompt"
+ },
+ "prefill_tokens_per_s": {
+  "v": 10000,
+  "src": "author assumption; identical hardware and model in all architectures"
+ },
+ "output_tokens": {
+  "v": 500,
+  "src": "illustrative response"
+ },
+ "decode_tokens_per_s": {
+  "v": 60,
+  "src": "author assumption: per-user streaming rate; identical in all architectures"
+ },
+ "agent_calls": {
+  "v": 50,
+  "src": "illustrative agentic task of sequential model calls"
+ },
+ "orbital_isl_round_trip_km_far": {
+  "v": 5000,
+  "src": "v1.9 screen upper case: compute satellite far from the user, e.g. a dawn-dusk orbit serving a midday user"
+ },
+ "gateway_route_km": {
+  "v": 200,
+  "src": "author assumption: terrestrial fibre route from a user on the ordinary Internet to the nearest satellite ground gateway"
+ },
+ "orbital_access_note": {
+  "v": "Direct terminal: user dish -> satellite -> optical path -> compute satellite and back (2 ground-space legs). Gateway: terrestrial fibre to a gateway, then the same space path. Orbital rows are the same for every city because the geometry is assumed, not because service is measured.",
+  "src": "v2.2"
+ }
+}

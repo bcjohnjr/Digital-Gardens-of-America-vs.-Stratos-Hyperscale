@@ -1,0 +1,31 @@
+{
+ "fleet_gpus": 1371395,
+ "headline_run": "DGA-scale MoE (fills the fleet for 100 days)",
+ "runs": {
+  "405B dense (Llama-3.1-405B scale, 3.8e25 FLOP)": {
+   "total_params": 405000000000.0,
+   "active_params": 405000000000.0,
+   "train_flop": 3.8e+25,
+   "replica_gpus": 11
+  },
+  "2T-parameter MoE, 200B active (1e27 FLOP, illustrative frontier)": {
+   "total_params": 2000000000000.0,
+   "active_params": 200000000000.0,
+   "train_flop": 1e+27,
+   "replica_gpus": 55
+  },
+  "DGA-scale MoE (fills the fleet for 100 days)": {
+   "total_params": 92950462613157.56,
+   "active_params": 9295046261315.756,
+   "train_flop": 2.07354924e+28,
+   "replica_gpus": 2518
+  }
+ },
+ "orbital_satellites": 19048,
+ "orbital_mesh_cut_tbps": {
+  "0.2": 41.404347597806684,
+  "1.0": 207.0217379890334,
+  "10.0": 2070.217379890334
+ },
+ "note": "Computational throughput only (time to execute the FLOP budget), not time to equal model quality."
+}

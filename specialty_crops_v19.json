@@ -122,7 +122,7 @@
       "annual_revenue_usd": 4040124.4799999995,
       "annual_cost_usd": 5366488.799999999,
       "annual_net_usd": -1326364.3199999994,
-      "cost_per_trillion_if_incremental_usd": 996411.6915218667,
+      "cost_per_trillion_if_incremental_usd": 996405.3899543845,
       "net_offset_per_trillion_usd": -40.12977627537815,
       "annual_dryer_heat_mwh": 167.265,
       "annual_growing_heat_mwh": 10440.0
@@ -134,7 +134,7 @@
       "annual_revenue_usd": 7214508.0,
       "annual_cost_usd": 5810160.0,
       "annual_net_usd": 1404348.0,
-      "cost_per_trillion_if_incremental_usd": 996329.0725364027,
+      "cost_per_trillion_if_incremental_usd": 996322.7709689206,
       "net_offset_per_trillion_usd": 42.48920918859969,
       "annual_dryer_heat_mwh": 238.95,
       "annual_growing_heat_mwh": 10440.0
@@ -146,7 +146,7 @@
       "annual_revenue_usd": 10821762.0,
       "annual_cost_usd": 6425040.0,
       "annual_net_usd": 4396722.0,
-      "cost_per_trillion_if_incremental_usd": 996238.536853754,
+      "cost_per_trillion_if_incremental_usd": 996232.2352862718,
       "net_offset_per_trillion_usd": 133.02489183743518,
       "annual_dryer_heat_mwh": 298.6875,
       "annual_growing_heat_mwh": 10440.0
@@ -237,7 +237,7 @@
   "honey_break_even_usd_lb": 5.645161290322581,
   "saffron_labor_hours_g": 0.4533333333333333,
   "mushroom_drying_parity_usd_kg": 200.0,
-  "baseline_cost_usd_trillion": 996371.5617455913,
+  "baseline_cost_usd_trillion": 996365.2601781092,
   "farm_dryer_heat_mwh": 409999.9999998899,
   "baseline_market_produce_usd": 320000000.0,
   "notes": "Incremental pilot area and costs only; not added to base case, existing free and market produce intact. If substituting space, deduct displaced net margin and heat opportunity cost. No pollination-service, carbon or brand premium credit. Price, yield and cost are screening assumptions. Heat use is annual energy only, not a dispatch or seasonal capacity guarantee. Fresh and dry outputs mutually exclusive."

@@ -9,14 +9,14 @@
       "mean_live_fraction": 1,
       "relative_throughput": 1,
       "paid_equiv_gpu_h": 9181076186.547,
-      "annual_cost_usd": 32931947586.58234,
-      "usd_per_gpu_h": 3.5869376222841294,
-      "partial_carbon_mt": 2.0307561577366227,
-      "kg_per_gpu_h": 0.22118933733632257,
+      "annual_cost_usd": 32931739307.9662,
+      "usd_per_gpu_h": 3.586914936641193,
+      "partial_carbon_mt": 2.030747744913186,
+      "kg_per_gpu_h": 0.22118842101417627,
       "launch_carbon_mt": 0,
-      "premium_vs_stratos_pct": 10.77097935423379,
-      "matched_carbon_mt": 2.0307561577366227,
-      "price_20pct_margin_usd_per_gpu_h": 4.483672027855161
+      "premium_vs_stratos_pct": 10.770278781447207,
+      "matched_carbon_mt": 2.030747744913186,
+      "price_20pct_margin_usd_per_gpu_h": 4.4836436708014915
     },
     {
       "platform": "Stratos-type",
@@ -109,7 +109,7 @@
       "manufacture_extra_mt": 0.11555250025998731,
       "shared_hardware_mt": 0.238896,
       "launch_price_parity_usd_kg": {
-        "Digital Gardens": 461.7491821666608,
+        "Digital Gardens": 461.7340876219689,
         "Stratos-type": 229.67760823055946
       },
       "fleet_1m_replacement_launches_y": 4464.5,
@@ -136,7 +136,7 @@
       "manufacture_extra_mt": 0.2050290708726975,
       "shared_hardware_mt": 0.423882,
       "launch_price_parity_usd_kg": {
-        "Digital Gardens": -579.8841573254435,
+        "Digital Gardens": -579.8926640438339,
         "Stratos-type": -710.670979066003
       },
       "fleet_1m_replacement_launches_y": 5952.5,
@@ -163,7 +163,7 @@
       "manufacture_extra_mt": 0.5849326354999076,
       "shared_hardware_mt": 0.690102,
       "launch_price_parity_usd_kg": {
-        "Digital Gardens": -734.4613603601948,
+        "Digital Gardens": -734.4648531051542,
         "Stratos-type": -788.160682640677
       },
       "fleet_1m_replacement_launches_y": 13889.0,
@@ -417,7 +417,7 @@
   "reference_gpu_h": 9181076186.547,
   "ground_hardware_cost_annual": 24915818003.161205,
   "community_program_increment_usd_per_gpu_h": 0.13632625464839634,
-  "community_net_subsidy_usd_per_gpu_h": 0.4746499097574856,
+  "community_net_subsidy_usd_per_gpu_h": 0.47462722411454944,
   "thermal_sun": {
     "heat_kw": 192.50000000000003,
     "solar_m2": 905.8823529411766,

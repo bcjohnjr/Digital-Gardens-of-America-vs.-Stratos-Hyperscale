@@ -1,6 +1,6 @@
 {
-  "baseline_compute_t_per_trillion": 64.66785862655847,
-  "baseline_community_t_per_trillion": -34.830523563305356,
+  "baseline_compute_t_per_trillion": 64.66760409262895,
+  "baseline_community_t_per_trillion": -34.835618238609456,
   "steel_shell_t": 449250.0,
   "hybrid_shell_t": 336937.5,
   "annual_shell_saving_t": 5615.625,
@@ -15,15 +15,15 @@
     "annualized_durable_t": 9265.78125,
     "vault_emissions_t_y": 101.08125,
     "methane_extra_t_y": 0.0,
-    "compute_gross_t_per_trillion": 64.50101351197615,
-    "compute_storage_adjusted_t_per_trillion": 64.2206729426678,
-    "community_storage_adjusted_t_per_trillion": -35.27770924719602,
+    "compute_gross_t_per_trillion": 64.50075897804663,
+    "compute_storage_adjusted_t_per_trillion": 64.22041840873828,
+    "community_storage_adjusted_t_per_trillion": -35.282803922500115,
     "net_storage_benefit_t_y": 9164.7
   },
   "annual_total_benefit_t": 14780.325,
-  "compute_timber_only_t_per_trillion": 64.49795525122008,
-  "community_timber_only_t_per_trillion": -35.000426938643756,
-  "annual_community_ideal_net_t": -1165994.4106272971,
+  "compute_timber_only_t_per_trillion": 64.49770071729056,
+  "community_timber_only_t_per_trillion": -35.00552161394785,
+  "annual_community_ideal_net_t": -1166162.7991949026,
   "agriculture": [
     {
       "building": "greenhouses",
@@ -71,9 +71,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -84,9 +84,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.49948438159811,
-      "community_storage_adjusted_t_per_trillion": -34.99889780826571,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4992298476686,
+      "community_storage_adjusted_t_per_trillion": -35.00399248356981,
       "net_storage_benefit_t_y": -50.540625
     },
     {
@@ -97,9 +97,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.50101351197615,
-      "community_storage_adjusted_t_per_trillion": -34.99736867788766,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.50075897804663,
+      "community_storage_adjusted_t_per_trillion": -35.00246335319176,
       "net_storage_benefit_t_y": -101.08125
     },
     {
@@ -110,9 +110,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -123,9 +123,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.49948438159811,
-      "community_storage_adjusted_t_per_trillion": -34.99889780826571,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4992298476686,
+      "community_storage_adjusted_t_per_trillion": -35.00399248356981,
       "net_storage_benefit_t_y": -50.540625
     },
     {
@@ -136,9 +136,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.50101351197615,
-      "community_storage_adjusted_t_per_trillion": -34.99736867788766,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.50075897804663,
+      "community_storage_adjusted_t_per_trillion": -35.00246335319176,
       "net_storage_benefit_t_y": -101.08125
     },
     {
@@ -149,9 +149,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -162,9 +162,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.49948438159811,
-      "community_storage_adjusted_t_per_trillion": -34.99889780826571,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4992298476686,
+      "community_storage_adjusted_t_per_trillion": -35.00399248356981,
       "net_storage_benefit_t_y": -50.540625
     },
     {
@@ -175,9 +175,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.50101351197615,
-      "community_storage_adjusted_t_per_trillion": -34.99736867788766,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.50075897804663,
+      "community_storage_adjusted_t_per_trillion": -35.00246335319176,
       "net_storage_benefit_t_y": -101.08125
     },
     {
@@ -188,9 +188,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -201,9 +201,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.49948438159811,
-      "community_storage_adjusted_t_per_trillion": -34.99889780826571,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4992298476686,
+      "community_storage_adjusted_t_per_trillion": -35.00399248356981,
       "net_storage_benefit_t_y": -50.540625
     },
     {
@@ -214,9 +214,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.50101351197615,
-      "community_storage_adjusted_t_per_trillion": -34.99736867788766,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.50075897804663,
+      "community_storage_adjusted_t_per_trillion": -35.00246335319176,
       "net_storage_benefit_t_y": -101.08125
     },
     {
@@ -227,9 +227,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -240,9 +240,9 @@
       "annualized_durable_t": 1158.22265625,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.46444181043456,
-      "community_storage_adjusted_t_per_trillion": -35.033940379429254,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.46418727650506,
+      "community_storage_adjusted_t_per_trillion": -35.039035054733354,
       "net_storage_benefit_t_y": 1107.68203125
     },
     {
@@ -253,9 +253,9 @@
       "annualized_durable_t": 2316.4453125,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.43092836964907,
-      "community_storage_adjusted_t_per_trillion": -35.06745382021475,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.43067383571955,
+      "community_storage_adjusted_t_per_trillion": -35.072548495518845,
       "net_storage_benefit_t_y": 2215.3640625
     },
     {
@@ -266,9 +266,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -279,9 +279,9 @@
       "annualized_durable_t": 2316.4453125,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.42939923927102,
-      "community_storage_adjusted_t_per_trillion": -35.0689829505928,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4291447053415,
+      "community_storage_adjusted_t_per_trillion": -35.0740776258969,
       "net_storage_benefit_t_y": 2265.9046875
     },
     {
@@ -292,9 +292,9 @@
       "annualized_durable_t": 4632.890625,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.36084322732198,
-      "community_storage_adjusted_t_per_trillion": -35.13753896254184,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.36058869339246,
+      "community_storage_adjusted_t_per_trillion": -35.14263363784594,
       "net_storage_benefit_t_y": 4531.809375
     },
     {
@@ -305,9 +305,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -318,9 +318,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.49948438159811,
-      "community_storage_adjusted_t_per_trillion": -34.99889780826571,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4992298476686,
+      "community_storage_adjusted_t_per_trillion": -35.00399248356981,
       "net_storage_benefit_t_y": -50.540625
     },
     {
@@ -331,9 +331,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.50101351197615,
-      "community_storage_adjusted_t_per_trillion": -34.99736867788766,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.50075897804663,
+      "community_storage_adjusted_t_per_trillion": -35.00246335319176,
       "net_storage_benefit_t_y": -101.08125
     },
     {
@@ -344,9 +344,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -357,9 +357,9 @@
       "annualized_durable_t": 2084.80078125,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.43640775350373,
-      "community_storage_adjusted_t_per_trillion": -35.06197443636009,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.43615321957421,
+      "community_storage_adjusted_t_per_trillion": -35.06706911166419,
       "net_storage_benefit_t_y": 2034.26015625
     },
     {
@@ -370,9 +370,9 @@
       "annualized_durable_t": 4169.6015625,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.3748602557874,
-      "community_storage_adjusted_t_per_trillion": -35.12352193407642,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.37460572185788,
+      "community_storage_adjusted_t_per_trillion": -35.12861660938052,
       "net_storage_benefit_t_y": 4068.5203125
     },
     {
@@ -383,9 +383,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -396,9 +396,9 @@
       "annualized_durable_t": 4169.6015625,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.37333112540935,
-      "community_storage_adjusted_t_per_trillion": -35.12505106445447,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.37307659147983,
+      "community_storage_adjusted_t_per_trillion": -35.13014573975857,
       "net_storage_benefit_t_y": 4119.0609375
     },
     {
@@ -409,9 +409,9 @@
       "annualized_durable_t": 8339.203125,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.24870699959864,
-      "community_storage_adjusted_t_per_trillion": -35.24967519026518,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.24845246566912,
+      "community_storage_adjusted_t_per_trillion": -35.25476986556928,
       "net_storage_benefit_t_y": 8238.121875
     },
     {
@@ -422,9 +422,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -435,9 +435,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.49948438159811,
-      "community_storage_adjusted_t_per_trillion": -34.99889780826571,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4992298476686,
+      "community_storage_adjusted_t_per_trillion": -35.00399248356981,
       "net_storage_benefit_t_y": -50.540625
     },
     {
@@ -448,9 +448,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.50101351197615,
-      "community_storage_adjusted_t_per_trillion": -34.99736867788766,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.50075897804663,
+      "community_storage_adjusted_t_per_trillion": -35.00246335319176,
       "net_storage_benefit_t_y": -101.08125
     },
     {
@@ -461,9 +461,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -474,9 +474,9 @@
       "annualized_durable_t": 2316.4453125,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.42939923927102,
-      "community_storage_adjusted_t_per_trillion": -35.0689829505928,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.4291447053415,
+      "community_storage_adjusted_t_per_trillion": -35.0740776258969,
       "net_storage_benefit_t_y": 2265.9046875
     },
     {
@@ -487,9 +487,9 @@
       "annualized_durable_t": 4632.890625,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.36084322732198,
-      "community_storage_adjusted_t_per_trillion": -35.13753896254184,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.36058869339246,
+      "community_storage_adjusted_t_per_trillion": -35.14263363784594,
       "net_storage_benefit_t_y": 4531.809375
     },
     {
@@ -500,9 +500,9 @@
       "annualized_durable_t": 0.0,
       "vault_emissions_t_y": 0.0,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49795525122008,
-      "compute_storage_adjusted_t_per_trillion": 64.49795525122008,
-      "community_storage_adjusted_t_per_trillion": -35.000426938643756,
+      "compute_gross_t_per_trillion": 64.49770071729056,
+      "compute_storage_adjusted_t_per_trillion": 64.49770071729056,
+      "community_storage_adjusted_t_per_trillion": -35.00552161394785,
       "net_storage_benefit_t_y": 0.0
     },
     {
@@ -513,9 +513,9 @@
       "annualized_durable_t": 4632.890625,
       "vault_emissions_t_y": 50.540625,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.49948438159811,
-      "compute_storage_adjusted_t_per_trillion": 64.35931409694393,
-      "community_storage_adjusted_t_per_trillion": -35.13906809291989,
+      "compute_gross_t_per_trillion": 64.4992298476686,
+      "compute_storage_adjusted_t_per_trillion": 64.35905956301441,
+      "community_storage_adjusted_t_per_trillion": -35.144162768223985,
       "net_storage_benefit_t_y": 4582.35
     },
     {
@@ -526,9 +526,9 @@
       "annualized_durable_t": 9265.78125,
       "vault_emissions_t_y": 101.08125,
       "methane_extra_t_y": 0.0,
-      "compute_gross_t_per_trillion": 64.50101351197615,
-      "compute_storage_adjusted_t_per_trillion": 64.2206729426678,
-      "community_storage_adjusted_t_per_trillion": -35.27770924719602,
+      "compute_gross_t_per_trillion": 64.50075897804663,
+      "compute_storage_adjusted_t_per_trillion": 64.22041840873828,
+      "community_storage_adjusted_t_per_trillion": -35.282803922500115,
       "net_storage_benefit_t_y": 9164.7
     }
   ],
@@ -537,37 +537,37 @@
       "orbital_case": "optimistic",
       "dga_case": "existing",
       "orbital_t_per_trillion": 19.6708846205016,
-      "credit_fraction_threshold": 0.46484966724727966
+      "credit_fraction_threshold": 0.4647996994659066
     },
     {
       "orbital_case": "optimistic",
       "dga_case": "timber only",
       "orbital_t_per_trillion": 19.6708846205016,
-      "credit_fraction_threshold": 0.46318138286935107
+      "credit_fraction_threshold": 0.46313141526543405
     },
     {
       "orbital_case": "optimistic",
       "dga_case": "timber plus ideal storage",
       "orbital_t_per_trillion": 19.6708846205016,
-      "credit_fraction_threshold": 0.46045874276457155
+      "credit_fraction_threshold": 0.46040877545026276
     },
     {
       "orbital_case": "central",
       "dga_case": "existing",
       "orbital_t_per_trillion": 44.969002347798764,
-      "credit_fraction_threshold": 0.21644698241898258
+      "credit_fraction_threshold": 0.21639704106029395
     },
     {
       "orbital_case": "central",
       "dga_case": "timber only",
       "orbital_t_per_trillion": 44.969002347798764,
-      "credit_fraction_threshold": 0.214778698041054
+      "credit_fraction_threshold": 0.21472875685982137
     },
     {
       "orbital_case": "central",
       "dga_case": "timber plus ideal storage",
       "orbital_t_per_trillion": 44.969002347798764,
-      "credit_fraction_threshold": 0.2120560579362745
+      "credit_fraction_threshold": 0.21200611704465008
     },
     {
       "orbital_case": "stress",
@@ -590,20 +590,20 @@
     {
       "orbital_case": "central clean grid",
       "dga_case": "existing",
-      "orbital_t_per_trillion": 39.654674204096004,
-      "credit_fraction_threshold": 0.26862846853523775
+      "orbital_t_per_trillion": 39.654668022399655,
+      "credit_fraction_threshold": 0.2685785823241694
     },
     {
       "orbital_case": "central clean grid",
       "dga_case": "timber only",
-      "orbital_t_per_trillion": 39.654674204096004,
-      "credit_fraction_threshold": 0.26696018415730915
+      "orbital_t_per_trillion": 39.654668022399655,
+      "credit_fraction_threshold": 0.2669102981236969
     },
     {
       "orbital_case": "central clean grid",
       "dga_case": "timber plus ideal storage",
-      "orbital_t_per_trillion": 39.654674204096004,
-      "credit_fraction_threshold": 0.26423754405252964
+      "orbital_t_per_trillion": 39.654668022399655,
+      "credit_fraction_threshold": 0.2641876583085256
     }
   ],
   "notes": "Ideal 100% retention/eligibility/additionality is an upper-bound assumption, not a verified removal. Agriculture excluded from headline; no double counting of existing food LCA or stored carbon. No cost credit or carbon price assumed; vault cost sensitivity separate.",
