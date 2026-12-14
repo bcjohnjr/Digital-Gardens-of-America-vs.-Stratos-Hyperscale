@@ -1,0 +1,19 @@
+community,region,population_2020,facility_mw,status,lat,lon,receiving_water,km_to_receiving_water,note,return_pipe_km
+Kelso,Cowlitz / Lower Columbia,12720,58.51,Initial screening,46.146,-122.908,Columbia River via 2-km return pipe (local stream: Cowlitz River),2,Cowlitz confluence with Columbia about 5 km downstream,2.0
+Longview,Cowlitz / Lower Columbia,37818,173.95,Initial screening,46.138,-122.938,Columbia River,1,18th row inferred from network total (651086 people; 2995.00 MW) - confirm against digitalgardens.us,0.0
+Woodland,Cowlitz / Lower Columbia,6531,30.04,Initial screening,45.904,-122.744,Columbia River via 3-km return pipe (local stream: Lewis River),3,,3.0
+Kalama,Cowlitz / Lower Columbia,2960,13.62,Initial screening,46.008,-122.845,Columbia River,1,,0.0
+Ridgefield,Metro Columbia,10325,47.49,Initial screening,45.815,-122.743,Columbia River via 3-km return pipe (local water: Lake River),3,,3.0
+Vancouver,Metro Columbia,190915,878.21,Initial screening,45.639,-122.661,Columbia River,1,,0.0
+Camas,Metro Columbia,26065,119.9,Initial screening,45.587,-122.4,Columbia River,1,,0.0
+Washougal,Metro Columbia,17039,78.38,Initial screening,45.583,-122.353,Columbia River,1,,0.0
+North Bonneville,Columbia Gorge,965,4.44,Initial screening,45.638,-121.968,Columbia River,1,,0.0
+Stevenson,Columbia Gorge,1491,6.86,Initial screening,45.696,-121.885,Columbia River,1,,0.0
+White Salmon,Columbia Gorge,2485,11.43,Initial screening,45.728,-121.486,Columbia River,2,,0.0
+Bingen,Columbia Gorge,778,3.58,Initial screening,45.716,-121.465,Columbia River,1,,0.0
+Yakima,Yakima Basin,96968,446.05,Additional local verification,46.602,-120.506,Yakima River,2,Not on the Columbia mainstem: Columbia confluence (near Richland) is more than 100 km downstream,0.0
+Sunnyside,Yakima Basin,16375,75.33,Additional local verification,46.323,-120.009,Yakima River,5,Not on the Columbia mainstem,0.0
+Prosser,Yakima Basin,6062,27.89,Initial screening,46.207,-119.769,Yakima River,1,Not on the Columbia mainstem,0.0
+Richland,Tri-Cities,60560,278.58,Additional local verification,46.286,-119.284,Columbia River,1,,0.0
+Kennewick,Tri-Cities,83921,386.04,Additional local verification,46.211,-119.137,Columbia River,1,,0.0
+Pasco,Tri-Cities,77108,354.7,Moratorium active,46.24,-119.101,Columbia River,1,Local moratorium reported on digitalgardens.us network table,0.0
