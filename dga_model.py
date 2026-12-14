@@ -10,7 +10,7 @@ food, mobility, fuels, jobs, Free From Fentanyl + recovery housing, Low Carbon C
 All inputs: dga_parameters.json, dga_communities.csv, dga_wind_sites.csv.  All outputs are written flat:
   dga_results.json, dga_results_summary.md, dga_hourly_dispatch_<case>.csv.gz, dga_node_heat_river.csv
 """
-import json, math, os, sys, time
+import json, os, math, os, sys, time
 from pathlib import Path
 import numpy as np
 import dga_thermal as th
@@ -379,7 +379,7 @@ def _first_series(sites, days, kind, system, P):
                 return v * 0.0283168, site, "daily mean flow"
         else:
             mx = HERE / f"dga_usgs_{site}_00010max.csv"
-            if mx.exists():
+            if mx.exists() and os.environ.get("DGA_RIVER_FALLBACK") != "1":   # v2.5: =1 reproduces the mean+offset bound
                 d = pd.read_csv(mx); d["date"] = pd.to_datetime(d["date"])
                 v = pd.to_numeric(d["value"], errors="coerce"); v.index = d["date"]
                 v = v[~v.index.duplicated()].sort_index().reindex(days)
@@ -658,7 +658,7 @@ def bpa_validation(wcf, times):
     """Compares the calibrated ERA5 fleet with BPA balancing-authority wind (capacity proxy: rolling 30-day 99.5th pct)."""
     files = sorted(HERE.glob("dga_bpa_wind_load_*.csv.gz"))
     if not files:
-        return dict(status="BPA files not present - run: py dga_fetch_wind.py --only bpa")
+        return dict(status="BPA files not present - run: python fetch_validation_data.py, or python bpa_tidy.py on saved BPA workbooks")
     b = pd.concat([pd.read_csv(f, index_col=0, parse_dates=True) for f in files]).sort_index()
     if "bpa_wind_mw" not in b:
         return dict(status="BPA files present but no wind column parsed")
@@ -695,7 +695,22 @@ def _bpa_profile(times, target_cf):
     if s.notna().mean() < 0.8:
         return None
     s = s.interpolate(limit=6).fillna(s.mean()).to_numpy()
-    return s * target_cf / s.mean()
+    return bounded_rescale(s, target_cf)
+
+
+def bounded_rescale(s, target_cf, cap=1.0, tol=1e-10):
+    """v2.5: scale a capacity-factor profile to a target mean without exceeding nameplate (cap). Plain multiplication
+    (v2.4) pushed 3.3% of hours above 100%; here min(m*s, cap) is solved for the multiplier m by bisection."""
+    s = np.clip(np.asarray(s, float), 0.0, cap)
+    if s.mean() >= target_cf:
+        return s * target_cf / s.mean()
+    if (s > 0).mean() * cap < target_cf:
+        raise ValueError("target mean not reachable under the cap")
+    lo, hi = target_cf / s.mean(), cap / s[s > 0].min()
+    while hi - lo > tol * hi:
+        m = (lo + hi) / 2
+        lo, hi = (m, hi) if np.minimum(m * s, cap).mean() < target_cf else (lo, m)
+    return np.minimum(hi * s, cap)
 
 
 def _wtk_profile(sites, weights, times):

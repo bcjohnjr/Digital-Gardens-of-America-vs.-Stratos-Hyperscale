@@ -3,11 +3,11 @@ import community_ledger as cl
 class TestCommunityLedger(unittest.TestCase):
  @classmethod
  def setUpClass(cls):cls.o=cl.run()
- def test_gross(self):self.assertAlmostEqual(self.o['gross_mt_y'],2.214893680107813,places=7)
- def test_full(self):self.assertAlmostEqual(self.o['main'][0]['net_t_per_trillion'],-34.8305,places=3)
- def test_no_seaweed(self):self.assertAlmostEqual(self.o['main'][2]['net_t_per_trillion'],-5.3732,places=3)
- def test_restrictive(self):self.assertAlmostEqual(self.o['main'][3]['net_t_per_trillion'],14.0035,places=3)
- def test_no_credit(self):self.assertAlmostEqual(self.o['main'][4]['net_t_per_trillion'],67.01265,places=3)
+ def test_gross(self):self.assertAlmostEqual(self.o['gross_mt_y'],2.2147256495943592,places=7)
+ def test_full(self):self.assertAlmostEqual(self.o['main'][0]['net_t_per_trillion'],-34.8356,places=3)
+ def test_no_seaweed(self):self.assertAlmostEqual(self.o['main'][2]['net_t_per_trillion'],-5.3783,places=3)
+ def test_restrictive(self):self.assertAlmostEqual(self.o['main'][3]['net_t_per_trillion'],13.9984,places=3)
+ def test_no_credit(self):self.assertAlmostEqual(self.o['main'][4]['net_t_per_trillion'],67.00757,places=3)
  def test_uncertainty(self):
   for z in self.o['credit_sensitivity']:self.assertAlmostEqual(z['net_mt_y'],z['gross_mt_y']+z['additional_program_mt_y']-z['credit_mt_y'])
  def test_common_benchmark(self):
